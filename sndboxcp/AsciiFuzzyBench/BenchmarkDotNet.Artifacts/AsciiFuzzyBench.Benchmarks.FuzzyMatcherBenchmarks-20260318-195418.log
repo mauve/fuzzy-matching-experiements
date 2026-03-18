@@ -1,0 +1,1838 @@
+// Validating benchmarks:
+// ***** BenchmarkRunner: Start   *****
+// ***** Found 18 benchmark(s) in total *****
+// ***** Building 1 exe(s) in Parallel: Start   *****
+// start dotnet  restore /p:UseSharedCompilation=false /p:BuildInParallel=false /m:1 /p:Deterministic=true /p:Optimize=true /p:IntermediateOutputPath="/home/mikae/sndboxcp/AsciiFuzzyBench/bin/Release/net10.0/227a09a7-c56f-4913-9995-b4716dfb7f28/obj/Release/net10.0/" /p:OutDir="/home/mikae/sndboxcp/AsciiFuzzyBench/bin/Release/net10.0/227a09a7-c56f-4913-9995-b4716dfb7f28/bin/Release/net10.0/" /p:OutputPath="/home/mikae/sndboxcp/AsciiFuzzyBench/bin/Release/net10.0/227a09a7-c56f-4913-9995-b4716dfb7f28/bin/Release/net10.0/" in /home/mikae/sndboxcp/AsciiFuzzyBench/bin/Release/net10.0/227a09a7-c56f-4913-9995-b4716dfb7f28
+// command took 1.08 sec and exited with 0
+// start dotnet  build -c Release --no-restore /p:UseSharedCompilation=false /p:BuildInParallel=false /m:1 /p:Deterministic=true /p:Optimize=true /p:IntermediateOutputPath="/home/mikae/sndboxcp/AsciiFuzzyBench/bin/Release/net10.0/227a09a7-c56f-4913-9995-b4716dfb7f28/obj/Release/net10.0/" /p:OutDir="/home/mikae/sndboxcp/AsciiFuzzyBench/bin/Release/net10.0/227a09a7-c56f-4913-9995-b4716dfb7f28/bin/Release/net10.0/" /p:OutputPath="/home/mikae/sndboxcp/AsciiFuzzyBench/bin/Release/net10.0/227a09a7-c56f-4913-9995-b4716dfb7f28/bin/Release/net10.0/" --output "/home/mikae/sndboxcp/AsciiFuzzyBench/bin/Release/net10.0/227a09a7-c56f-4913-9995-b4716dfb7f28/bin/Release/net10.0/" in /home/mikae/sndboxcp/AsciiFuzzyBench/bin/Release/net10.0/227a09a7-c56f-4913-9995-b4716dfb7f28
+// command took 8.92 sec and exited with 0
+// ***** Done, took 00:00:10 (10.05 sec)   *****
+// Found 18 benchmarks:
+//   FuzzyMatcherBenchmarks.BaselineTop1Score: ShortRun(IterationCount=3, LaunchCount=1, WarmupCount=3) [Query=compute vmss update]
+//   FuzzyMatcherBenchmarks.OptimizedTop1Score: ShortRun(IterationCount=3, LaunchCount=1, WarmupCount=3) [Query=compute vmss update]
+//   FuzzyMatcherBenchmarks.BaselineTop1Score: ShortRun(IterationCount=3, LaunchCount=1, WarmupCount=3) [Query=cosmo(...)reate [30]]
+//   FuzzyMatcherBenchmarks.OptimizedTop1Score: ShortRun(IterationCount=3, LaunchCount=1, WarmupCount=3) [Query=cosmo(...)reate [30]]
+//   FuzzyMatcherBenchmarks.BaselineTop1Score: ShortRun(IterationCount=3, LaunchCount=1, WarmupCount=3) [Query=dataf(...)reate [27]]
+//   FuzzyMatcherBenchmarks.OptimizedTop1Score: ShortRun(IterationCount=3, LaunchCount=1, WarmupCount=3) [Query=dataf(...)reate [27]]
+//   FuzzyMatcherBenchmarks.BaselineTop1Score: ShortRun(IterationCount=3, LaunchCount=1, WarmupCount=3) [Query=dns zone a rec add]
+//   FuzzyMatcherBenchmarks.OptimizedTop1Score: ShortRun(IterationCount=3, LaunchCount=1, WarmupCount=3) [Query=dns zone a rec add]
+//   FuzzyMatcherBenchmarks.BaselineTop1Score: ShortRun(IterationCount=3, LaunchCount=1, WarmupCount=3) [Query=eventgrid topic list]
+//   FuzzyMatcherBenchmarks.OptimizedTop1Score: ShortRun(IterationCount=3, LaunchCount=1, WarmupCount=3) [Query=eventgrid topic list]
+//   FuzzyMatcherBenchmarks.BaselineTop1Score: ShortRun(IterationCount=3, LaunchCount=1, WarmupCount=3) [Query=keyvault sec set]
+//   FuzzyMatcherBenchmarks.OptimizedTop1Score: ShortRun(IterationCount=3, LaunchCount=1, WarmupCount=3) [Query=keyvault sec set]
+//   FuzzyMatcherBenchmarks.BaselineTop1Score: ShortRun(IterationCount=3, LaunchCount=1, WarmupCount=3) [Query=netwo(...)reate [27]]
+//   FuzzyMatcherBenchmarks.OptimizedTop1Score: ShortRun(IterationCount=3, LaunchCount=1, WarmupCount=3) [Query=netwo(...)reate [27]]
+//   FuzzyMatcherBenchmarks.BaselineTop1Score: ShortRun(IterationCount=3, LaunchCount=1, WarmupCount=3) [Query=stor acc show]
+//   FuzzyMatcherBenchmarks.OptimizedTop1Score: ShortRun(IterationCount=3, LaunchCount=1, WarmupCount=3) [Query=stor acc show]
+//   FuzzyMatcherBenchmarks.BaselineTop1Score: ShortRun(IterationCount=3, LaunchCount=1, WarmupCount=3) [Query=webpu grp gr]
+//   FuzzyMatcherBenchmarks.OptimizedTop1Score: ShortRun(IterationCount=3, LaunchCount=1, WarmupCount=3) [Query=webpu grp gr]
+
+// **************************
+// Benchmark: FuzzyMatcherBenchmarks.BaselineTop1Score: ShortRun(IterationCount=3, LaunchCount=1, WarmupCount=3) [Query=compute vmss update]
+// *** Execute ***
+// Launch: 1 / 1
+// Execute: dotnet 227a09a7-c56f-4913-9995-b4716dfb7f28.dll --anonymousPipes 112 113 --benchmarkName "AsciiFuzzyBench.Benchmarks.FuzzyMatcherBenchmarks.BaselineTop1Score(Query: \"compute vmss update\")" --job ShortRun --benchmarkId 0 in /home/mikae/sndboxcp/AsciiFuzzyBench/bin/Release/net10.0/227a09a7-c56f-4913-9995-b4716dfb7f28/bin/Release/net10.0
+// Failed to set up high priority (Permission denied). In order to run benchmarks with high priority, make sure you have the right permissions.
+// BeforeAnythingElse
+
+// Benchmark Process Environment Information:
+// BenchmarkDotNet v0.14.0
+// Runtime=.NET 10.0.3 (10.0.326.7603), X64 RyuJIT AVX-512F+CD+BW+DQ+VL+VBMI
+// GC=Concurrent Workstation
+// HardwareIntrinsics=AVX-512F+CD+BW+DQ+VL+VBMI,AES,BMI1,BMI2,FMA,LZCNT,PCLMUL,POPCNT VectorSize=256
+// Job: ShortRun(IterationCount=3, LaunchCount=1, WarmupCount=3)
+
+OverheadJitting  1: 1 op, 276045.00 ns, 276.0450 us/op
+WorkloadJitting  1: 1 op, 6152767.00 ns, 6.1528 ms/op
+
+OverheadJitting  2: 16 op, 566347.00 ns, 35.3967 us/op
+WorkloadJitting  2: 16 op, 60933437.00 ns, 3.8083 ms/op
+
+WorkloadPilot    1: 16 op, 56556066.00 ns, 3.5348 ms/op
+WorkloadPilot    2: 32 op, 114530584.00 ns, 3.5791 ms/op
+WorkloadPilot    3: 64 op, 177796193.00 ns, 2.7781 ms/op
+WorkloadPilot    4: 128 op, 70834277.00 ns, 553.3928 us/op
+WorkloadPilot    5: 256 op, 140763086.00 ns, 549.8558 us/op
+WorkloadPilot    6: 512 op, 264093274.00 ns, 515.8072 us/op
+WorkloadPilot    7: 1024 op, 549472165.00 ns, 536.5939 us/op
+
+OverheadWarmup   1: 1024 op, 3446.00 ns, 3.3652 ns/op
+OverheadWarmup   2: 1024 op, 2287.00 ns, 2.2334 ns/op
+OverheadWarmup   3: 1024 op, 2047.00 ns, 1.9990 ns/op
+OverheadWarmup   4: 1024 op, 2191.00 ns, 2.1396 ns/op
+OverheadWarmup   5: 1024 op, 2370.00 ns, 2.3145 ns/op
+OverheadWarmup   6: 1024 op, 2234.00 ns, 2.1816 ns/op
+OverheadWarmup   7: 1024 op, 2271.00 ns, 2.2178 ns/op
+OverheadWarmup   8: 1024 op, 2296.00 ns, 2.2422 ns/op
+OverheadWarmup   9: 1024 op, 2423.00 ns, 2.3662 ns/op
+OverheadWarmup  10: 1024 op, 2696.00 ns, 2.6328 ns/op
+
+OverheadActual   1: 1024 op, 2412.00 ns, 2.3555 ns/op
+OverheadActual   2: 1024 op, 2486.00 ns, 2.4277 ns/op
+OverheadActual   3: 1024 op, 2455.00 ns, 2.3975 ns/op
+OverheadActual   4: 1024 op, 2264.00 ns, 2.2109 ns/op
+OverheadActual   5: 1024 op, 2584.00 ns, 2.5234 ns/op
+OverheadActual   6: 1024 op, 2462.00 ns, 2.4043 ns/op
+OverheadActual   7: 1024 op, 2338.00 ns, 2.2832 ns/op
+OverheadActual   8: 1024 op, 2252.00 ns, 2.1992 ns/op
+OverheadActual   9: 1024 op, 2275.00 ns, 2.2217 ns/op
+OverheadActual  10: 1024 op, 2218.00 ns, 2.1660 ns/op
+OverheadActual  11: 1024 op, 2293.00 ns, 2.2393 ns/op
+OverheadActual  12: 1024 op, 2195.00 ns, 2.1436 ns/op
+OverheadActual  13: 1024 op, 2379.00 ns, 2.3232 ns/op
+OverheadActual  14: 1024 op, 3058.00 ns, 2.9863 ns/op
+OverheadActual  15: 1024 op, 4452.00 ns, 4.3477 ns/op
+OverheadActual  16: 1024 op, 2587.00 ns, 2.5264 ns/op
+OverheadActual  17: 1024 op, 2190.00 ns, 2.1387 ns/op
+OverheadActual  18: 1024 op, 2389.00 ns, 2.3330 ns/op
+OverheadActual  19: 1024 op, 2248.00 ns, 2.1953 ns/op
+OverheadActual  20: 1024 op, 2419.00 ns, 2.3623 ns/op
+
+WorkloadWarmup   1: 1024 op, 553439774.00 ns, 540.4685 us/op
+WorkloadWarmup   2: 1024 op, 533461751.00 ns, 520.9587 us/op
+WorkloadWarmup   3: 1024 op, 532262169.00 ns, 519.7873 us/op
+
+// BeforeActualRun
+WorkloadActual   1: 1024 op, 530220620.00 ns, 517.7936 us/op
+WorkloadActual   2: 1024 op, 537075485.00 ns, 524.4878 us/op
+WorkloadActual   3: 1024 op, 583291690.00 ns, 569.6208 us/op
+
+// AfterActualRun
+WorkloadResult   1: 1024 op, 530218236.00 ns, 517.7912 us/op
+WorkloadResult   2: 1024 op, 537073101.00 ns, 524.4855 us/op
+WorkloadResult   3: 1024 op, 583289306.00 ns, 569.6185 us/op
+// GC:  0 0 0 736 1024
+// Threading:  0 0 1024
+
+// AfterAll
+// Benchmark Process 83420 has exited with code 0.
+
+Mean = 537.298 μs, StdErr = 16.275 μs (3.03%), N = 3, StdDev = 28.189 μs
+Min = 517.791 μs, Q1 = 521.138 μs, Median = 524.485 μs, Q3 = 547.052 μs, Max = 569.618 μs
+IQR = 25.914 μs, LowerFence = 482.268 μs, UpperFence = 585.922 μs
+ConfidenceInterval = [23.018 μs; 1,051.578 μs] (CI 99.9%), Margin = 514.280 μs (95.72% of Mean)
+Skewness = 0.36, Kurtosis = 0.67, MValue = 2
+
+// ** Remained 17 (94.4 %) benchmark(s) to run. Estimated finish 2026-03-18 19:56 (0h 1m from now) **
+// **************************
+// Benchmark: FuzzyMatcherBenchmarks.OptimizedTop1Score: ShortRun(IterationCount=3, LaunchCount=1, WarmupCount=3) [Query=compute vmss update]
+// *** Execute ***
+// Launch: 1 / 1
+// Execute: dotnet 227a09a7-c56f-4913-9995-b4716dfb7f28.dll --anonymousPipes 112 113 --benchmarkName "AsciiFuzzyBench.Benchmarks.FuzzyMatcherBenchmarks.OptimizedTop1Score(Query: \"compute vmss update\")" --job ShortRun --benchmarkId 1 in /home/mikae/sndboxcp/AsciiFuzzyBench/bin/Release/net10.0/227a09a7-c56f-4913-9995-b4716dfb7f28/bin/Release/net10.0
+// Failed to set up high priority (Permission denied). In order to run benchmarks with high priority, make sure you have the right permissions.
+// BeforeAnythingElse
+
+// Benchmark Process Environment Information:
+// BenchmarkDotNet v0.14.0
+// Runtime=.NET 10.0.3 (10.0.326.7603), X64 RyuJIT AVX-512F+CD+BW+DQ+VL+VBMI
+// GC=Concurrent Workstation
+// HardwareIntrinsics=AVX-512F+CD+BW+DQ+VL+VBMI,AES,BMI1,BMI2,FMA,LZCNT,PCLMUL,POPCNT VectorSize=256
+// Job: ShortRun(IterationCount=3, LaunchCount=1, WarmupCount=3)
+
+OverheadJitting  1: 1 op, 240702.00 ns, 240.7020 us/op
+WorkloadJitting  1: 1 op, 438761.00 ns, 438.7610 us/op
+
+OverheadJitting  2: 16 op, 497152.00 ns, 31.0720 us/op
+WorkloadJitting  2: 16 op, 1416810.00 ns, 88.5506 us/op
+
+WorkloadPilot    1: 16 op, 938681.00 ns, 58.6676 us/op
+WorkloadPilot    2: 32 op, 1769822.00 ns, 55.3069 us/op
+WorkloadPilot    3: 64 op, 3423374.00 ns, 53.4902 us/op
+WorkloadPilot    4: 128 op, 6248207.00 ns, 48.8141 us/op
+WorkloadPilot    5: 256 op, 11842591.00 ns, 46.2601 us/op
+WorkloadPilot    6: 512 op, 22994348.00 ns, 44.9108 us/op
+WorkloadPilot    7: 1024 op, 45801304.00 ns, 44.7278 us/op
+WorkloadPilot    8: 2048 op, 88904183.00 ns, 43.4102 us/op
+WorkloadPilot    9: 4096 op, 69380602.00 ns, 16.9386 us/op
+WorkloadPilot   10: 8192 op, 93050601.00 ns, 11.3587 us/op
+WorkloadPilot   11: 16384 op, 188933176.00 ns, 11.5316 us/op
+WorkloadPilot   12: 32768 op, 339516790.00 ns, 10.3612 us/op
+WorkloadPilot   13: 65536 op, 697645048.00 ns, 10.6452 us/op
+
+OverheadWarmup   1: 65536 op, 113875.00 ns, 1.7376 ns/op
+OverheadWarmup   2: 65536 op, 117683.00 ns, 1.7957 ns/op
+OverheadWarmup   3: 65536 op, 119650.00 ns, 1.8257 ns/op
+OverheadWarmup   4: 65536 op, 120760.00 ns, 1.8427 ns/op
+OverheadWarmup   5: 65536 op, 124089.00 ns, 1.8934 ns/op
+OverheadWarmup   6: 65536 op, 136347.00 ns, 2.0805 ns/op
+OverheadWarmup   7: 65536 op, 113876.00 ns, 1.7376 ns/op
+OverheadWarmup   8: 65536 op, 117608.00 ns, 1.7946 ns/op
+OverheadWarmup   9: 65536 op, 115430.00 ns, 1.7613 ns/op
+
+OverheadActual   1: 65536 op, 116543.00 ns, 1.7783 ns/op
+OverheadActual   2: 65536 op, 120419.00 ns, 1.8374 ns/op
+OverheadActual   3: 65536 op, 131369.00 ns, 2.0045 ns/op
+OverheadActual   4: 65536 op, 121764.00 ns, 1.8580 ns/op
+OverheadActual   5: 65536 op, 117796.00 ns, 1.7974 ns/op
+OverheadActual   6: 65536 op, 117778.00 ns, 1.7971 ns/op
+OverheadActual   7: 65536 op, 117835.00 ns, 1.7980 ns/op
+OverheadActual   8: 65536 op, 121454.00 ns, 1.8532 ns/op
+OverheadActual   9: 65536 op, 129691.00 ns, 1.9789 ns/op
+OverheadActual  10: 65536 op, 122265.00 ns, 1.8656 ns/op
+OverheadActual  11: 65536 op, 118642.00 ns, 1.8103 ns/op
+OverheadActual  12: 65536 op, 132472.00 ns, 2.0214 ns/op
+OverheadActual  13: 65536 op, 117956.00 ns, 1.7999 ns/op
+OverheadActual  14: 65536 op, 117886.00 ns, 1.7988 ns/op
+OverheadActual  15: 65536 op, 117651.00 ns, 1.7952 ns/op
+
+WorkloadWarmup   1: 65536 op, 670922946.00 ns, 10.2375 us/op
+WorkloadWarmup   2: 65536 op, 688072489.00 ns, 10.4992 us/op
+WorkloadWarmup   3: 65536 op, 711967290.00 ns, 10.8638 us/op
+
+// BeforeActualRun
+WorkloadActual   1: 65536 op, 681253093.00 ns, 10.3951 us/op
+WorkloadActual   2: 65536 op, 658433225.00 ns, 10.0469 us/op
+WorkloadActual   3: 65536 op, 682895035.00 ns, 10.4202 us/op
+
+// AfterActualRun
+WorkloadResult   1: 65536 op, 681134451.00 ns, 10.3933 us/op
+WorkloadResult   2: 65536 op, 658314583.00 ns, 10.0451 us/op
+WorkloadResult   3: 65536 op, 682776393.00 ns, 10.4183 us/op
+// GC:  0 0 0 736 65536
+// Threading:  0 0 65536
+
+// AfterAll
+// Benchmark Process 83440 has exited with code 0.
+
+Mean = 10.286 μs, StdErr = 0.120 μs (1.17%), N = 3, StdDev = 0.209 μs
+Min = 10.045 μs, Q1 = 10.219 μs, Median = 10.393 μs, Q3 = 10.406 μs, Max = 10.418 μs
+IQR = 0.187 μs, LowerFence = 9.939 μs, UpperFence = 10.686 μs
+ConfidenceInterval = [6.479 μs; 14.092 μs] (CI 99.9%), Margin = 3.806 μs (37.01% of Mean)
+Skewness = -0.38, Kurtosis = 0.67, MValue = 2
+
+// ** Remained 16 (88.9 %) benchmark(s) to run. Estimated finish 2026-03-18 19:56 (0h 1m from now) **
+// **************************
+// Benchmark: FuzzyMatcherBenchmarks.BaselineTop1Score: ShortRun(IterationCount=3, LaunchCount=1, WarmupCount=3) [Query=cosmo(...)reate [30]]
+// *** Execute ***
+// Launch: 1 / 1
+// Execute: dotnet 227a09a7-c56f-4913-9995-b4716dfb7f28.dll --anonymousPipes 112 113 --benchmarkName "AsciiFuzzyBench.Benchmarks.FuzzyMatcherBenchmarks.BaselineTop1Score(Query: \"cosmos sql db container create\")" --job ShortRun --benchmarkId 2 in /home/mikae/sndboxcp/AsciiFuzzyBench/bin/Release/net10.0/227a09a7-c56f-4913-9995-b4716dfb7f28/bin/Release/net10.0
+// Failed to set up high priority (Permission denied). In order to run benchmarks with high priority, make sure you have the right permissions.
+// BeforeAnythingElse
+
+// Benchmark Process Environment Information:
+// BenchmarkDotNet v0.14.0
+// Runtime=.NET 10.0.3 (10.0.326.7603), X64 RyuJIT AVX-512F+CD+BW+DQ+VL+VBMI
+// GC=Concurrent Workstation
+// HardwareIntrinsics=AVX-512F+CD+BW+DQ+VL+VBMI,AES,BMI1,BMI2,FMA,LZCNT,PCLMUL,POPCNT VectorSize=256
+// Job: ShortRun(IterationCount=3, LaunchCount=1, WarmupCount=3)
+
+OverheadJitting  1: 1 op, 226107.00 ns, 226.1070 us/op
+WorkloadJitting  1: 1 op, 5469074.00 ns, 5.4691 ms/op
+
+OverheadJitting  2: 16 op, 363681.00 ns, 22.7301 us/op
+WorkloadJitting  2: 16 op, 65749818.00 ns, 4.1094 ms/op
+
+WorkloadPilot    1: 16 op, 75819947.00 ns, 4.7387 ms/op
+WorkloadPilot    2: 32 op, 117073743.00 ns, 3.6586 ms/op
+WorkloadPilot    3: 64 op, 81529846.00 ns, 1.2739 ms/op
+WorkloadPilot    4: 128 op, 77155575.00 ns, 602.7779 us/op
+WorkloadPilot    5: 256 op, 142674015.00 ns, 557.3204 us/op
+WorkloadPilot    6: 512 op, 282974580.00 ns, 552.6847 us/op
+WorkloadPilot    7: 1024 op, 583573181.00 ns, 569.8957 us/op
+
+OverheadWarmup   1: 1024 op, 3869.00 ns, 3.7783 ns/op
+OverheadWarmup   2: 1024 op, 2119.00 ns, 2.0693 ns/op
+OverheadWarmup   3: 1024 op, 2279.00 ns, 2.2256 ns/op
+OverheadWarmup   4: 1024 op, 2388.00 ns, 2.3320 ns/op
+OverheadWarmup   5: 1024 op, 2179.00 ns, 2.1279 ns/op
+OverheadWarmup   6: 1024 op, 2118.00 ns, 2.0684 ns/op
+OverheadWarmup   7: 1024 op, 2248.00 ns, 2.1953 ns/op
+OverheadWarmup   8: 1024 op, 2122.00 ns, 2.0723 ns/op
+
+OverheadActual   1: 1024 op, 3819.00 ns, 3.7295 ns/op
+OverheadActual   2: 1024 op, 2303.00 ns, 2.2490 ns/op
+OverheadActual   3: 1024 op, 2380.00 ns, 2.3242 ns/op
+OverheadActual   4: 1024 op, 2181.00 ns, 2.1299 ns/op
+OverheadActual   5: 1024 op, 2127.00 ns, 2.0771 ns/op
+OverheadActual   6: 1024 op, 2123.00 ns, 2.0732 ns/op
+OverheadActual   7: 1024 op, 2310.00 ns, 2.2559 ns/op
+OverheadActual   8: 1024 op, 2210.00 ns, 2.1582 ns/op
+OverheadActual   9: 1024 op, 2207.00 ns, 2.1553 ns/op
+OverheadActual  10: 1024 op, 2641.00 ns, 2.5791 ns/op
+OverheadActual  11: 1024 op, 2721.00 ns, 2.6572 ns/op
+OverheadActual  12: 1024 op, 2541.00 ns, 2.4814 ns/op
+OverheadActual  13: 1024 op, 2464.00 ns, 2.4063 ns/op
+OverheadActual  14: 1024 op, 2397.00 ns, 2.3408 ns/op
+OverheadActual  15: 1024 op, 2465.00 ns, 2.4072 ns/op
+OverheadActual  16: 1024 op, 2377.00 ns, 2.3213 ns/op
+OverheadActual  17: 1024 op, 3833.00 ns, 3.7432 ns/op
+OverheadActual  18: 1024 op, 3581.00 ns, 3.4971 ns/op
+OverheadActual  19: 1024 op, 2249.00 ns, 2.1963 ns/op
+OverheadActual  20: 1024 op, 2529.00 ns, 2.4697 ns/op
+
+WorkloadWarmup   1: 1024 op, 590042537.00 ns, 576.2134 us/op
+WorkloadWarmup   2: 1024 op, 602677595.00 ns, 588.5523 us/op
+WorkloadWarmup   3: 1024 op, 619942425.00 ns, 605.4125 us/op
+
+// BeforeActualRun
+WorkloadActual   1: 1024 op, 601250277.00 ns, 587.1585 us/op
+WorkloadActual   2: 1024 op, 627724732.00 ns, 613.0124 us/op
+WorkloadActual   3: 1024 op, 630680625.00 ns, 615.8990 us/op
+
+// AfterActualRun
+WorkloadResult   1: 1024 op, 601247888.50 ns, 587.1561 us/op
+WorkloadResult   2: 1024 op, 627722343.50 ns, 613.0101 us/op
+WorkloadResult   3: 1024 op, 630678236.50 ns, 615.8967 us/op
+// GC:  0 0 0 736 1024
+// Threading:  0 0 1024
+
+// AfterAll
+// Benchmark Process 83466 has exited with code 0.
+
+Mean = 605.354 μs, StdErr = 9.137 μs (1.51%), N = 3, StdDev = 15.826 μs
+Min = 587.156 μs, Q1 = 600.083 μs, Median = 613.010 μs, Q3 = 614.453 μs, Max = 615.897 μs
+IQR = 14.370 μs, LowerFence = 578.528 μs, UpperFence = 636.009 μs
+ConfidenceInterval = [316.629 μs; 894.080 μs] (CI 99.9%), Margin = 288.726 μs (47.70% of Mean)
+Skewness = -0.37, Kurtosis = 0.67, MValue = 2
+
+// ** Remained 15 (83.3 %) benchmark(s) to run. Estimated finish 2026-03-18 19:56 (0h 1m from now) **
+// **************************
+// Benchmark: FuzzyMatcherBenchmarks.OptimizedTop1Score: ShortRun(IterationCount=3, LaunchCount=1, WarmupCount=3) [Query=cosmo(...)reate [30]]
+// *** Execute ***
+// Launch: 1 / 1
+// Execute: dotnet 227a09a7-c56f-4913-9995-b4716dfb7f28.dll --anonymousPipes 112 113 --benchmarkName "AsciiFuzzyBench.Benchmarks.FuzzyMatcherBenchmarks.OptimizedTop1Score(Query: \"cosmos sql db container create\")" --job ShortRun --benchmarkId 3 in /home/mikae/sndboxcp/AsciiFuzzyBench/bin/Release/net10.0/227a09a7-c56f-4913-9995-b4716dfb7f28/bin/Release/net10.0
+// Failed to set up high priority (Permission denied). In order to run benchmarks with high priority, make sure you have the right permissions.
+// BeforeAnythingElse
+
+// Benchmark Process Environment Information:
+// BenchmarkDotNet v0.14.0
+// Runtime=.NET 10.0.3 (10.0.326.7603), X64 RyuJIT AVX-512F+CD+BW+DQ+VL+VBMI
+// GC=Concurrent Workstation
+// HardwareIntrinsics=AVX-512F+CD+BW+DQ+VL+VBMI,AES,BMI1,BMI2,FMA,LZCNT,PCLMUL,POPCNT VectorSize=256
+// Job: ShortRun(IterationCount=3, LaunchCount=1, WarmupCount=3)
+
+OverheadJitting  1: 1 op, 244440.00 ns, 244.4400 us/op
+WorkloadJitting  1: 1 op, 287147.00 ns, 287.1470 us/op
+
+OverheadJitting  2: 16 op, 254664.00 ns, 15.9165 us/op
+WorkloadJitting  2: 16 op, 431229.00 ns, 26.9518 us/op
+
+WorkloadPilot    1: 16 op, 221291.00 ns, 13.8307 us/op
+WorkloadPilot    2: 32 op, 394472.00 ns, 12.3273 us/op
+WorkloadPilot    3: 64 op, 796747.00 ns, 12.4492 us/op
+WorkloadPilot    4: 128 op, 1494720.00 ns, 11.6775 us/op
+WorkloadPilot    5: 256 op, 3781377.00 ns, 14.7710 us/op
+WorkloadPilot    6: 512 op, 8784669.00 ns, 17.1576 us/op
+WorkloadPilot    7: 1024 op, 11617037.00 ns, 11.3448 us/op
+WorkloadPilot    8: 2048 op, 21060367.00 ns, 10.2834 us/op
+WorkloadPilot    9: 4096 op, 41917993.00 ns, 10.2339 us/op
+WorkloadPilot   10: 8192 op, 80001672.00 ns, 9.7658 us/op
+WorkloadPilot   11: 16384 op, 111206028.00 ns, 6.7875 us/op
+WorkloadPilot   12: 32768 op, 189271678.00 ns, 5.7761 us/op
+WorkloadPilot   13: 65536 op, 358807351.00 ns, 5.4750 us/op
+WorkloadPilot   14: 131072 op, 728769308.00 ns, 5.5601 us/op
+
+OverheadWarmup   1: 131072 op, 222162.00 ns, 1.6950 ns/op
+OverheadWarmup   2: 131072 op, 220978.00 ns, 1.6859 ns/op
+OverheadWarmup   3: 131072 op, 221002.00 ns, 1.6861 ns/op
+OverheadWarmup   4: 131072 op, 223994.00 ns, 1.7089 ns/op
+OverheadWarmup   5: 131072 op, 238456.00 ns, 1.8193 ns/op
+OverheadWarmup   6: 131072 op, 232797.00 ns, 1.7761 ns/op
+OverheadWarmup   7: 131072 op, 228913.00 ns, 1.7465 ns/op
+OverheadWarmup   8: 131072 op, 237149.00 ns, 1.8093 ns/op
+OverheadWarmup   9: 131072 op, 254012.00 ns, 1.9380 ns/op
+OverheadWarmup  10: 131072 op, 233453.00 ns, 1.7811 ns/op
+
+OverheadActual   1: 131072 op, 223617.00 ns, 1.7061 ns/op
+OverheadActual   2: 131072 op, 230893.00 ns, 1.7616 ns/op
+OverheadActual   3: 131072 op, 268468.00 ns, 2.0482 ns/op
+OverheadActual   4: 131072 op, 234392.00 ns, 1.7883 ns/op
+OverheadActual   5: 131072 op, 221062.00 ns, 1.6866 ns/op
+OverheadActual   6: 131072 op, 235285.00 ns, 1.7951 ns/op
+OverheadActual   7: 131072 op, 237108.00 ns, 1.8090 ns/op
+OverheadActual   8: 131072 op, 233857.00 ns, 1.7842 ns/op
+OverheadActual   9: 131072 op, 235152.00 ns, 1.7941 ns/op
+OverheadActual  10: 131072 op, 236611.00 ns, 1.8052 ns/op
+OverheadActual  11: 131072 op, 235194.00 ns, 1.7944 ns/op
+OverheadActual  12: 131072 op, 235593.00 ns, 1.7974 ns/op
+OverheadActual  13: 131072 op, 235111.00 ns, 1.7938 ns/op
+OverheadActual  14: 131072 op, 323669.00 ns, 2.4694 ns/op
+OverheadActual  15: 131072 op, 237107.00 ns, 1.8090 ns/op
+
+WorkloadWarmup   1: 131072 op, 719755469.00 ns, 5.4913 us/op
+WorkloadWarmup   2: 131072 op, 731250373.00 ns, 5.5790 us/op
+WorkloadWarmup   3: 131072 op, 723616832.00 ns, 5.5208 us/op
+
+// BeforeActualRun
+WorkloadActual   1: 131072 op, 758134022.00 ns, 5.7841 us/op
+WorkloadActual   2: 131072 op, 720825712.00 ns, 5.4995 us/op
+WorkloadActual   3: 131072 op, 744027918.00 ns, 5.6765 us/op
+
+// AfterActualRun
+WorkloadResult   1: 131072 op, 757898828.00 ns, 5.7823 us/op
+WorkloadResult   2: 131072 op, 720590518.00 ns, 5.4977 us/op
+WorkloadResult   3: 131072 op, 743792724.00 ns, 5.6747 us/op
+// GC:  0 0 0 736 131072
+// Threading:  0 0 131072
+
+// AfterAll
+// Benchmark Process 83491 has exited with code 0.
+
+Mean = 5.652 μs, StdErr = 0.083 μs (1.47%), N = 3, StdDev = 0.144 μs
+Min = 5.498 μs, Q1 = 5.586 μs, Median = 5.675 μs, Q3 = 5.728 μs, Max = 5.782 μs
+IQR = 0.142 μs, LowerFence = 5.373 μs, UpperFence = 5.942 μs
+ConfidenceInterval = [3.030 μs; 8.274 μs] (CI 99.9%), Margin = 2.622 μs (46.40% of Mean)
+Skewness = -0.16, Kurtosis = 0.67, MValue = 2
+
+// ** Remained 14 (77.8 %) benchmark(s) to run. Estimated finish 2026-03-18 19:56 (0h 1m from now) **
+// **************************
+// Benchmark: FuzzyMatcherBenchmarks.BaselineTop1Score: ShortRun(IterationCount=3, LaunchCount=1, WarmupCount=3) [Query=dataf(...)reate [27]]
+// *** Execute ***
+// Launch: 1 / 1
+// Execute: dotnet 227a09a7-c56f-4913-9995-b4716dfb7f28.dll --anonymousPipes 112 113 --benchmarkName "AsciiFuzzyBench.Benchmarks.FuzzyMatcherBenchmarks.BaselineTop1Score(Query: \"datafactory pipeline create\")" --job ShortRun --benchmarkId 4 in /home/mikae/sndboxcp/AsciiFuzzyBench/bin/Release/net10.0/227a09a7-c56f-4913-9995-b4716dfb7f28/bin/Release/net10.0
+// Failed to set up high priority (Permission denied). In order to run benchmarks with high priority, make sure you have the right permissions.
+// BeforeAnythingElse
+
+// Benchmark Process Environment Information:
+// BenchmarkDotNet v0.14.0
+// Runtime=.NET 10.0.3 (10.0.326.7603), X64 RyuJIT AVX-512F+CD+BW+DQ+VL+VBMI
+// GC=Concurrent Workstation
+// HardwareIntrinsics=AVX-512F+CD+BW+DQ+VL+VBMI,AES,BMI1,BMI2,FMA,LZCNT,PCLMUL,POPCNT VectorSize=256
+// Job: ShortRun(IterationCount=3, LaunchCount=1, WarmupCount=3)
+
+OverheadJitting  1: 1 op, 225321.00 ns, 225.3210 us/op
+WorkloadJitting  1: 1 op, 5344535.00 ns, 5.3445 ms/op
+
+OverheadJitting  2: 16 op, 375638.00 ns, 23.4774 us/op
+WorkloadJitting  2: 16 op, 54711915.00 ns, 3.4195 ms/op
+
+WorkloadPilot    1: 16 op, 52855183.00 ns, 3.3034 ms/op
+WorkloadPilot    2: 32 op, 105236053.00 ns, 3.2886 ms/op
+WorkloadPilot    3: 64 op, 30831667.00 ns, 481.7448 us/op
+WorkloadPilot    4: 128 op, 57694203.00 ns, 450.7360 us/op
+WorkloadPilot    5: 256 op, 117449057.00 ns, 458.7854 us/op
+WorkloadPilot    6: 512 op, 252539799.00 ns, 493.2418 us/op
+WorkloadPilot    7: 1024 op, 463079218.00 ns, 452.2258 us/op
+WorkloadPilot    8: 2048 op, 925398101.00 ns, 451.8545 us/op
+
+OverheadWarmup   1: 2048 op, 6319.00 ns, 3.0854 ns/op
+OverheadWarmup   2: 2048 op, 3963.00 ns, 1.9351 ns/op
+OverheadWarmup   3: 2048 op, 3894.00 ns, 1.9014 ns/op
+OverheadWarmup   4: 2048 op, 3960.00 ns, 1.9336 ns/op
+OverheadWarmup   5: 2048 op, 3900.00 ns, 1.9043 ns/op
+OverheadWarmup   6: 2048 op, 5835.00 ns, 2.8491 ns/op
+OverheadWarmup   7: 2048 op, 4108.00 ns, 2.0059 ns/op
+
+OverheadActual   1: 2048 op, 4170.00 ns, 2.0361 ns/op
+OverheadActual   2: 2048 op, 5129.00 ns, 2.5044 ns/op
+OverheadActual   3: 2048 op, 4834.00 ns, 2.3604 ns/op
+OverheadActual   4: 2048 op, 3943.00 ns, 1.9253 ns/op
+OverheadActual   5: 2048 op, 3950.00 ns, 1.9287 ns/op
+OverheadActual   6: 2048 op, 4137.00 ns, 2.0200 ns/op
+OverheadActual   7: 2048 op, 4277.00 ns, 2.0884 ns/op
+OverheadActual   8: 2048 op, 4268.00 ns, 2.0840 ns/op
+OverheadActual   9: 2048 op, 4132.00 ns, 2.0176 ns/op
+OverheadActual  10: 2048 op, 4243.00 ns, 2.0718 ns/op
+OverheadActual  11: 2048 op, 4094.00 ns, 1.9990 ns/op
+OverheadActual  12: 2048 op, 4118.00 ns, 2.0107 ns/op
+OverheadActual  13: 2048 op, 4170.00 ns, 2.0361 ns/op
+OverheadActual  14: 2048 op, 4075.00 ns, 1.9897 ns/op
+OverheadActual  15: 2048 op, 4201.00 ns, 2.0513 ns/op
+
+WorkloadWarmup   1: 2048 op, 999727812.00 ns, 488.1483 us/op
+WorkloadWarmup   2: 2048 op, 963903342.00 ns, 470.6559 us/op
+WorkloadWarmup   3: 2048 op, 941676983.00 ns, 459.8032 us/op
+
+// BeforeActualRun
+WorkloadActual   1: 2048 op, 936390791.00 ns, 457.2221 us/op
+WorkloadActual   2: 2048 op, 968397633.00 ns, 472.8504 us/op
+WorkloadActual   3: 2048 op, 954717252.00 ns, 466.1705 us/op
+
+// AfterActualRun
+WorkloadResult   1: 2048 op, 936386621.00 ns, 457.2200 us/op
+WorkloadResult   2: 2048 op, 968393463.00 ns, 472.8484 us/op
+WorkloadResult   3: 2048 op, 954713082.00 ns, 466.1685 us/op
+// GC:  0 0 0 736 2048
+// Threading:  0 0 2048
+
+// AfterAll
+// Benchmark Process 83517 has exited with code 0.
+
+Mean = 465.412 μs, StdErr = 4.527 μs (0.97%), N = 3, StdDev = 7.842 μs
+Min = 457.220 μs, Q1 = 461.694 μs, Median = 466.168 μs, Q3 = 469.508 μs, Max = 472.848 μs
+IQR = 7.814 μs, LowerFence = 449.973 μs, UpperFence = 481.230 μs
+ConfidenceInterval = [322.353 μs; 608.472 μs] (CI 99.9%), Margin = 143.059 μs (30.74% of Mean)
+Skewness = -0.1, Kurtosis = 0.67, MValue = 2
+
+// ** Remained 13 (72.2 %) benchmark(s) to run. Estimated finish 2026-03-18 19:56 (0h 1m from now) **
+// **************************
+// Benchmark: FuzzyMatcherBenchmarks.OptimizedTop1Score: ShortRun(IterationCount=3, LaunchCount=1, WarmupCount=3) [Query=dataf(...)reate [27]]
+// *** Execute ***
+// Launch: 1 / 1
+// Execute: dotnet 227a09a7-c56f-4913-9995-b4716dfb7f28.dll --anonymousPipes 112 113 --benchmarkName "AsciiFuzzyBench.Benchmarks.FuzzyMatcherBenchmarks.OptimizedTop1Score(Query: \"datafactory pipeline create\")" --job ShortRun --benchmarkId 5 in /home/mikae/sndboxcp/AsciiFuzzyBench/bin/Release/net10.0/227a09a7-c56f-4913-9995-b4716dfb7f28/bin/Release/net10.0
+// Failed to set up high priority (Permission denied). In order to run benchmarks with high priority, make sure you have the right permissions.
+// BeforeAnythingElse
+
+// Benchmark Process Environment Information:
+// BenchmarkDotNet v0.14.0
+// Runtime=.NET 10.0.3 (10.0.326.7603), X64 RyuJIT AVX-512F+CD+BW+DQ+VL+VBMI
+// GC=Concurrent Workstation
+// HardwareIntrinsics=AVX-512F+CD+BW+DQ+VL+VBMI,AES,BMI1,BMI2,FMA,LZCNT,PCLMUL,POPCNT VectorSize=256
+// Job: ShortRun(IterationCount=3, LaunchCount=1, WarmupCount=3)
+
+OverheadJitting  1: 1 op, 285881.00 ns, 285.8810 us/op
+WorkloadJitting  1: 1 op, 496017.00 ns, 496.0170 us/op
+
+OverheadJitting  2: 16 op, 261089.00 ns, 16.3181 us/op
+WorkloadJitting  2: 16 op, 765820.00 ns, 47.8638 us/op
+
+WorkloadPilot    1: 16 op, 559902.00 ns, 34.9939 us/op
+WorkloadPilot    2: 32 op, 1187184.00 ns, 37.0995 us/op
+WorkloadPilot    3: 64 op, 1931903.00 ns, 30.1860 us/op
+WorkloadPilot    4: 128 op, 3473589.00 ns, 27.1374 us/op
+WorkloadPilot    5: 256 op, 6695169.00 ns, 26.1530 us/op
+WorkloadPilot    6: 512 op, 12860473.00 ns, 25.1181 us/op
+WorkloadPilot    7: 1024 op, 24615833.00 ns, 24.0389 us/op
+WorkloadPilot    8: 2048 op, 48136331.00 ns, 23.5041 us/op
+WorkloadPilot    9: 4096 op, 115995211.00 ns, 28.3191 us/op
+WorkloadPilot   10: 8192 op, 64288990.00 ns, 7.8478 us/op
+WorkloadPilot   11: 16384 op, 129839097.00 ns, 7.9247 us/op
+WorkloadPilot   12: 32768 op, 286928778.00 ns, 8.7564 us/op
+WorkloadPilot   13: 65536 op, 527483080.00 ns, 8.0488 us/op
+
+OverheadWarmup   1: 65536 op, 120122.00 ns, 1.8329 ns/op
+OverheadWarmup   2: 65536 op, 122948.00 ns, 1.8760 ns/op
+OverheadWarmup   3: 65536 op, 132717.00 ns, 2.0251 ns/op
+OverheadWarmup   4: 65536 op, 120633.00 ns, 1.8407 ns/op
+OverheadWarmup   5: 65536 op, 117989.00 ns, 1.8004 ns/op
+OverheadWarmup   6: 65536 op, 117871.00 ns, 1.7986 ns/op
+OverheadWarmup   7: 65536 op, 117661.00 ns, 1.7954 ns/op
+OverheadWarmup   8: 65536 op, 145782.00 ns, 2.2245 ns/op
+OverheadWarmup   9: 65536 op, 121919.00 ns, 1.8603 ns/op
+
+OverheadActual   1: 65536 op, 117691.00 ns, 1.7958 ns/op
+OverheadActual   2: 65536 op, 122024.00 ns, 1.8619 ns/op
+OverheadActual   3: 65536 op, 117754.00 ns, 1.7968 ns/op
+OverheadActual   4: 65536 op, 122052.00 ns, 1.8624 ns/op
+OverheadActual   5: 65536 op, 117743.00 ns, 1.7966 ns/op
+OverheadActual   6: 65536 op, 120180.00 ns, 1.8338 ns/op
+OverheadActual   7: 65536 op, 121991.00 ns, 1.8614 ns/op
+OverheadActual   8: 65536 op, 121250.00 ns, 1.8501 ns/op
+OverheadActual   9: 65536 op, 120870.00 ns, 1.8443 ns/op
+OverheadActual  10: 65536 op, 120318.00 ns, 1.8359 ns/op
+OverheadActual  11: 65536 op, 120273.00 ns, 1.8352 ns/op
+OverheadActual  12: 65536 op, 120515.00 ns, 1.8389 ns/op
+OverheadActual  13: 65536 op, 120341.00 ns, 1.8363 ns/op
+OverheadActual  14: 65536 op, 120241.00 ns, 1.8347 ns/op
+OverheadActual  15: 65536 op, 120236.00 ns, 1.8347 ns/op
+
+WorkloadWarmup   1: 65536 op, 546475287.00 ns, 8.3386 us/op
+WorkloadWarmup   2: 65536 op, 533622288.00 ns, 8.1424 us/op
+WorkloadWarmup   3: 65536 op, 515133694.00 ns, 7.8603 us/op
+
+// BeforeActualRun
+WorkloadActual   1: 65536 op, 540019623.00 ns, 8.2400 us/op
+WorkloadActual   2: 65536 op, 530449808.00 ns, 8.0940 us/op
+WorkloadActual   3: 65536 op, 515334298.00 ns, 7.8634 us/op
+
+// AfterActualRun
+WorkloadResult   1: 65536 op, 539899305.00 ns, 8.2382 us/op
+WorkloadResult   2: 65536 op, 530329490.00 ns, 8.0922 us/op
+WorkloadResult   3: 65536 op, 515213980.00 ns, 7.8615 us/op
+// GC:  0 0 0 736 65536
+// Threading:  0 0 65536
+
+// AfterAll
+// Benchmark Process 83543 has exited with code 0.
+
+Mean = 8.064 μs, StdErr = 0.110 μs (1.36%), N = 3, StdDev = 0.190 μs
+Min = 7.862 μs, Q1 = 7.977 μs, Median = 8.092 μs, Q3 = 8.165 μs, Max = 8.238 μs
+IQR = 0.188 μs, LowerFence = 7.694 μs, UpperFence = 8.448 μs
+ConfidenceInterval = [4.599 μs; 11.529 μs] (CI 99.9%), Margin = 3.465 μs (42.97% of Mean)
+Skewness = -0.15, Kurtosis = 0.67, MValue = 2
+
+// ** Remained 12 (66.7 %) benchmark(s) to run. Estimated finish 2026-03-18 19:56 (0h 1m from now) **
+// **************************
+// Benchmark: FuzzyMatcherBenchmarks.BaselineTop1Score: ShortRun(IterationCount=3, LaunchCount=1, WarmupCount=3) [Query=dns zone a rec add]
+// *** Execute ***
+// Launch: 1 / 1
+// Execute: dotnet 227a09a7-c56f-4913-9995-b4716dfb7f28.dll --anonymousPipes 112 113 --benchmarkName "AsciiFuzzyBench.Benchmarks.FuzzyMatcherBenchmarks.BaselineTop1Score(Query: \"dns zone a rec add\")" --job ShortRun --benchmarkId 6 in /home/mikae/sndboxcp/AsciiFuzzyBench/bin/Release/net10.0/227a09a7-c56f-4913-9995-b4716dfb7f28/bin/Release/net10.0
+// Failed to set up high priority (Permission denied). In order to run benchmarks with high priority, make sure you have the right permissions.
+// BeforeAnythingElse
+
+// Benchmark Process Environment Information:
+// BenchmarkDotNet v0.14.0
+// Runtime=.NET 10.0.3 (10.0.326.7603), X64 RyuJIT AVX-512F+CD+BW+DQ+VL+VBMI
+// GC=Concurrent Workstation
+// HardwareIntrinsics=AVX-512F+CD+BW+DQ+VL+VBMI,AES,BMI1,BMI2,FMA,LZCNT,PCLMUL,POPCNT VectorSize=256
+// Job: ShortRun(IterationCount=3, LaunchCount=1, WarmupCount=3)
+
+OverheadJitting  1: 1 op, 311003.00 ns, 311.0030 us/op
+WorkloadJitting  1: 1 op, 6003972.00 ns, 6.0040 ms/op
+
+OverheadJitting  2: 16 op, 343713.00 ns, 21.4821 us/op
+WorkloadJitting  2: 16 op, 60845976.00 ns, 3.8029 ms/op
+
+WorkloadPilot    1: 16 op, 65680961.00 ns, 4.1051 ms/op
+WorkloadPilot    2: 32 op, 118941706.00 ns, 3.7169 ms/op
+WorkloadPilot    3: 64 op, 175006191.00 ns, 2.7345 ms/op
+WorkloadPilot    4: 128 op, 66311767.00 ns, 518.0607 us/op
+WorkloadPilot    5: 256 op, 130929534.00 ns, 511.4435 us/op
+WorkloadPilot    6: 512 op, 269678062.00 ns, 526.7150 us/op
+WorkloadPilot    7: 1024 op, 536468164.00 ns, 523.8947 us/op
+
+OverheadWarmup   1: 1024 op, 3959.00 ns, 3.8662 ns/op
+OverheadWarmup   2: 1024 op, 2376.00 ns, 2.3203 ns/op
+OverheadWarmup   3: 1024 op, 2289.00 ns, 2.2354 ns/op
+OverheadWarmup   4: 1024 op, 2164.00 ns, 2.1133 ns/op
+OverheadWarmup   5: 1024 op, 2180.00 ns, 2.1289 ns/op
+OverheadWarmup   6: 1024 op, 2332.00 ns, 2.2773 ns/op
+OverheadWarmup   7: 1024 op, 2619.00 ns, 2.5576 ns/op
+OverheadWarmup   8: 1024 op, 2320.00 ns, 2.2656 ns/op
+OverheadWarmup   9: 1024 op, 2510.00 ns, 2.4512 ns/op
+OverheadWarmup  10: 1024 op, 2558.00 ns, 2.4980 ns/op
+
+OverheadActual   1: 1024 op, 2493.00 ns, 2.4346 ns/op
+OverheadActual   2: 1024 op, 2518.00 ns, 2.4590 ns/op
+OverheadActual   3: 1024 op, 2808.00 ns, 2.7422 ns/op
+OverheadActual   4: 1024 op, 2272.00 ns, 2.2188 ns/op
+OverheadActual   5: 1024 op, 2268.00 ns, 2.2148 ns/op
+OverheadActual   6: 1024 op, 2328.00 ns, 2.2734 ns/op
+OverheadActual   7: 1024 op, 2250.00 ns, 2.1973 ns/op
+OverheadActual   8: 1024 op, 2341.00 ns, 2.2861 ns/op
+OverheadActual   9: 1024 op, 2348.00 ns, 2.2930 ns/op
+OverheadActual  10: 1024 op, 2412.00 ns, 2.3555 ns/op
+OverheadActual  11: 1024 op, 2359.00 ns, 2.3037 ns/op
+OverheadActual  12: 1024 op, 2668.00 ns, 2.6055 ns/op
+OverheadActual  13: 1024 op, 2478.00 ns, 2.4199 ns/op
+OverheadActual  14: 1024 op, 2578.00 ns, 2.5176 ns/op
+OverheadActual  15: 1024 op, 3925.00 ns, 3.8330 ns/op
+OverheadActual  16: 1024 op, 2299.00 ns, 2.2451 ns/op
+OverheadActual  17: 1024 op, 2194.00 ns, 2.1426 ns/op
+OverheadActual  18: 1024 op, 2581.00 ns, 2.5205 ns/op
+OverheadActual  19: 1024 op, 2225.00 ns, 2.1729 ns/op
+OverheadActual  20: 1024 op, 2342.00 ns, 2.2871 ns/op
+
+WorkloadWarmup   1: 1024 op, 577309281.00 ns, 563.7786 us/op
+WorkloadWarmup   2: 1024 op, 541520399.00 ns, 528.8285 us/op
+WorkloadWarmup   3: 1024 op, 536048247.00 ns, 523.4846 us/op
+
+// BeforeActualRun
+WorkloadActual   1: 1024 op, 564990033.00 ns, 551.7481 us/op
+WorkloadActual   2: 1024 op, 551751490.00 ns, 538.8198 us/op
+WorkloadActual   3: 1024 op, 541838590.00 ns, 529.1392 us/op
+
+// AfterActualRun
+WorkloadResult   1: 1024 op, 564987679.50 ns, 551.7458 us/op
+WorkloadResult   2: 1024 op, 551749136.50 ns, 538.8175 us/op
+WorkloadResult   3: 1024 op, 541836236.50 ns, 529.1369 us/op
+// GC:  0 0 0 736 1024
+// Threading:  0 0 1024
+
+// AfterAll
+// Benchmark Process 83562 has exited with code 0.
+
+Mean = 539.900 μs, StdErr = 6.549 μs (1.21%), N = 3, StdDev = 11.343 μs
+Min = 529.137 μs, Q1 = 533.977 μs, Median = 538.818 μs, Q3 = 545.282 μs, Max = 551.746 μs
+IQR = 11.304 μs, LowerFence = 517.021 μs, UpperFence = 562.238 μs
+ConfidenceInterval = [332.957 μs; 746.843 μs] (CI 99.9%), Margin = 206.943 μs (38.33% of Mean)
+Skewness = 0.09, Kurtosis = 0.67, MValue = 2
+
+// ** Remained 11 (61.1 %) benchmark(s) to run. Estimated finish 2026-03-18 19:56 (0h 1m from now) **
+// **************************
+// Benchmark: FuzzyMatcherBenchmarks.OptimizedTop1Score: ShortRun(IterationCount=3, LaunchCount=1, WarmupCount=3) [Query=dns zone a rec add]
+// *** Execute ***
+// Launch: 1 / 1
+// Execute: dotnet 227a09a7-c56f-4913-9995-b4716dfb7f28.dll --anonymousPipes 112 113 --benchmarkName "AsciiFuzzyBench.Benchmarks.FuzzyMatcherBenchmarks.OptimizedTop1Score(Query: \"dns zone a rec add\")" --job ShortRun --benchmarkId 7 in /home/mikae/sndboxcp/AsciiFuzzyBench/bin/Release/net10.0/227a09a7-c56f-4913-9995-b4716dfb7f28/bin/Release/net10.0
+// Failed to set up high priority (Permission denied). In order to run benchmarks with high priority, make sure you have the right permissions.
+// BeforeAnythingElse
+
+// Benchmark Process Environment Information:
+// BenchmarkDotNet v0.14.0
+// Runtime=.NET 10.0.3 (10.0.326.7603), X64 RyuJIT AVX-512F+CD+BW+DQ+VL+VBMI
+// GC=Concurrent Workstation
+// HardwareIntrinsics=AVX-512F+CD+BW+DQ+VL+VBMI,AES,BMI1,BMI2,FMA,LZCNT,PCLMUL,POPCNT VectorSize=256
+// Job: ShortRun(IterationCount=3, LaunchCount=1, WarmupCount=3)
+
+OverheadJitting  1: 1 op, 244378.00 ns, 244.3780 us/op
+WorkloadJitting  1: 1 op, 473612.00 ns, 473.6120 us/op
+
+OverheadJitting  2: 16 op, 286454.00 ns, 17.9034 us/op
+WorkloadJitting  2: 16 op, 550150.00 ns, 34.3844 us/op
+
+WorkloadPilot    1: 16 op, 266147.00 ns, 16.6342 us/op
+WorkloadPilot    2: 32 op, 535769.00 ns, 16.7428 us/op
+WorkloadPilot    3: 64 op, 1165047.00 ns, 18.2039 us/op
+WorkloadPilot    4: 128 op, 2097644.00 ns, 16.3878 us/op
+WorkloadPilot    5: 256 op, 4254394.00 ns, 16.6187 us/op
+WorkloadPilot    6: 512 op, 7901544.00 ns, 15.4327 us/op
+WorkloadPilot    7: 1024 op, 14073245.00 ns, 13.7434 us/op
+WorkloadPilot    8: 2048 op, 27306260.00 ns, 13.3331 us/op
+WorkloadPilot    9: 4096 op, 54786283.00 ns, 13.3756 us/op
+WorkloadPilot   10: 8192 op, 49919599.00 ns, 6.0937 us/op
+WorkloadPilot   11: 16384 op, 114658055.00 ns, 6.9982 us/op
+WorkloadPilot   12: 32768 op, 219154251.00 ns, 6.6881 us/op
+WorkloadPilot   13: 65536 op, 397585115.00 ns, 6.0667 us/op
+WorkloadPilot   14: 131072 op, 848511991.00 ns, 6.4736 us/op
+
+OverheadWarmup   1: 131072 op, 224349.00 ns, 1.7116 ns/op
+OverheadWarmup   2: 131072 op, 237288.00 ns, 1.8104 ns/op
+OverheadWarmup   3: 131072 op, 232146.00 ns, 1.7711 ns/op
+OverheadWarmup   4: 131072 op, 231406.00 ns, 1.7655 ns/op
+OverheadWarmup   5: 131072 op, 231381.00 ns, 1.7653 ns/op
+OverheadWarmup   6: 131072 op, 231193.00 ns, 1.7639 ns/op
+OverheadWarmup   7: 131072 op, 231512.00 ns, 1.7663 ns/op
+OverheadWarmup   8: 131072 op, 240120.00 ns, 1.8320 ns/op
+OverheadWarmup   9: 131072 op, 231313.00 ns, 1.7648 ns/op
+
+OverheadActual   1: 131072 op, 231736.00 ns, 1.7680 ns/op
+OverheadActual   2: 131072 op, 231858.00 ns, 1.7689 ns/op
+OverheadActual   3: 131072 op, 232158.00 ns, 1.7712 ns/op
+OverheadActual   4: 131072 op, 231402.00 ns, 1.7655 ns/op
+OverheadActual   5: 131072 op, 232749.00 ns, 1.7757 ns/op
+OverheadActual   6: 131072 op, 231863.00 ns, 1.7690 ns/op
+OverheadActual   7: 131072 op, 236517.00 ns, 1.8045 ns/op
+OverheadActual   8: 131072 op, 241461.00 ns, 1.8422 ns/op
+OverheadActual   9: 131072 op, 231501.00 ns, 1.7662 ns/op
+OverheadActual  10: 131072 op, 238055.00 ns, 1.8162 ns/op
+OverheadActual  11: 131072 op, 231747.00 ns, 1.7681 ns/op
+OverheadActual  12: 131072 op, 231507.00 ns, 1.7663 ns/op
+OverheadActual  13: 131072 op, 256269.00 ns, 1.9552 ns/op
+OverheadActual  14: 131072 op, 235007.00 ns, 1.7930 ns/op
+OverheadActual  15: 131072 op, 233979.00 ns, 1.7851 ns/op
+
+WorkloadWarmup   1: 131072 op, 834456657.00 ns, 6.3664 us/op
+WorkloadWarmup   2: 131072 op, 819515663.00 ns, 6.2524 us/op
+WorkloadWarmup   3: 131072 op, 822876917.00 ns, 6.2781 us/op
+
+// BeforeActualRun
+WorkloadActual   1: 131072 op, 838670921.00 ns, 6.3986 us/op
+WorkloadActual   2: 131072 op, 788817007.00 ns, 6.0182 us/op
+WorkloadActual   3: 131072 op, 793617544.00 ns, 6.0548 us/op
+
+// AfterActualRun
+WorkloadResult   1: 131072 op, 838438763.00 ns, 6.3968 us/op
+WorkloadResult   2: 131072 op, 788584849.00 ns, 6.0164 us/op
+WorkloadResult   3: 131072 op, 793385386.00 ns, 6.0531 us/op
+// GC:  0 0 0 736 131072
+// Threading:  0 0 131072
+
+// AfterAll
+// Benchmark Process 83586 has exited with code 0.
+
+Mean = 6.155 μs, StdErr = 0.121 μs (1.97%), N = 3, StdDev = 0.210 μs
+Min = 6.016 μs, Q1 = 6.035 μs, Median = 6.053 μs, Q3 = 6.225 μs, Max = 6.397 μs
+IQR = 0.190 μs, LowerFence = 5.749 μs, UpperFence = 6.510 μs
+ConfidenceInterval = [2.327 μs; 9.983 μs] (CI 99.9%), Margin = 3.828 μs (62.19% of Mean)
+Skewness = 0.37, Kurtosis = 0.67, MValue = 2
+
+// ** Remained 10 (55.6 %) benchmark(s) to run. Estimated finish 2026-03-18 19:56 (0h 1m from now) **
+// **************************
+// Benchmark: FuzzyMatcherBenchmarks.BaselineTop1Score: ShortRun(IterationCount=3, LaunchCount=1, WarmupCount=3) [Query=eventgrid topic list]
+// *** Execute ***
+// Launch: 1 / 1
+// Execute: dotnet 227a09a7-c56f-4913-9995-b4716dfb7f28.dll --anonymousPipes 105 114 --benchmarkName "AsciiFuzzyBench.Benchmarks.FuzzyMatcherBenchmarks.BaselineTop1Score(Query: \"eventgrid topic list\")" --job ShortRun --benchmarkId 8 in /home/mikae/sndboxcp/AsciiFuzzyBench/bin/Release/net10.0/227a09a7-c56f-4913-9995-b4716dfb7f28/bin/Release/net10.0
+// Failed to set up high priority (Permission denied). In order to run benchmarks with high priority, make sure you have the right permissions.
+// BeforeAnythingElse
+
+// Benchmark Process Environment Information:
+// BenchmarkDotNet v0.14.0
+// Runtime=.NET 10.0.3 (10.0.326.7603), X64 RyuJIT AVX-512F+CD+BW+DQ+VL+VBMI
+// GC=Concurrent Workstation
+// HardwareIntrinsics=AVX-512F+CD+BW+DQ+VL+VBMI,AES,BMI1,BMI2,FMA,LZCNT,PCLMUL,POPCNT VectorSize=256
+// Job: ShortRun(IterationCount=3, LaunchCount=1, WarmupCount=3)
+
+OverheadJitting  1: 1 op, 332837.00 ns, 332.8370 us/op
+WorkloadJitting  1: 1 op, 5671175.00 ns, 5.6712 ms/op
+
+OverheadJitting  2: 16 op, 350494.00 ns, 21.9059 us/op
+WorkloadJitting  2: 16 op, 60628345.00 ns, 3.7893 ms/op
+
+WorkloadPilot    1: 16 op, 55257000.00 ns, 3.4536 ms/op
+WorkloadPilot    2: 32 op, 110963398.00 ns, 3.4676 ms/op
+WorkloadPilot    3: 64 op, 104522816.00 ns, 1.6332 ms/op
+WorkloadPilot    4: 128 op, 66679806.00 ns, 520.9360 us/op
+WorkloadPilot    5: 256 op, 125384964.00 ns, 489.7850 us/op
+WorkloadPilot    6: 512 op, 255009660.00 ns, 498.0657 us/op
+WorkloadPilot    7: 1024 op, 504850387.00 ns, 493.0180 us/op
+
+OverheadWarmup   1: 1024 op, 4043.00 ns, 3.9482 ns/op
+OverheadWarmup   2: 1024 op, 2553.00 ns, 2.4932 ns/op
+OverheadWarmup   3: 1024 op, 2759.00 ns, 2.6943 ns/op
+OverheadWarmup   4: 1024 op, 2724.00 ns, 2.6602 ns/op
+OverheadWarmup   5: 1024 op, 2569.00 ns, 2.5088 ns/op
+OverheadWarmup   6: 1024 op, 2484.00 ns, 2.4258 ns/op
+OverheadWarmup   7: 1024 op, 2404.00 ns, 2.3477 ns/op
+OverheadWarmup   8: 1024 op, 2351.00 ns, 2.2959 ns/op
+OverheadWarmup   9: 1024 op, 2347.00 ns, 2.2920 ns/op
+OverheadWarmup  10: 1024 op, 2329.00 ns, 2.2744 ns/op
+
+OverheadActual   1: 1024 op, 2693.00 ns, 2.6299 ns/op
+OverheadActual   2: 1024 op, 3058.00 ns, 2.9863 ns/op
+OverheadActual   3: 1024 op, 2597.00 ns, 2.5361 ns/op
+OverheadActual   4: 1024 op, 2422.00 ns, 2.3652 ns/op
+OverheadActual   5: 1024 op, 3099.00 ns, 3.0264 ns/op
+OverheadActual   6: 1024 op, 2679.00 ns, 2.6162 ns/op
+OverheadActual   7: 1024 op, 2373.00 ns, 2.3174 ns/op
+OverheadActual   8: 1024 op, 2587.00 ns, 2.5264 ns/op
+OverheadActual   9: 1024 op, 2650.00 ns, 2.5879 ns/op
+OverheadActual  10: 1024 op, 2656.00 ns, 2.5938 ns/op
+OverheadActual  11: 1024 op, 2412.00 ns, 2.3555 ns/op
+OverheadActual  12: 1024 op, 2301.00 ns, 2.2471 ns/op
+OverheadActual  13: 1024 op, 2260.00 ns, 2.2070 ns/op
+OverheadActual  14: 1024 op, 2254.00 ns, 2.2012 ns/op
+OverheadActual  15: 1024 op, 4710.00 ns, 4.5996 ns/op
+OverheadActual  16: 1024 op, 2440.00 ns, 2.3828 ns/op
+OverheadActual  17: 1024 op, 2166.00 ns, 2.1152 ns/op
+OverheadActual  18: 1024 op, 2224.00 ns, 2.1719 ns/op
+OverheadActual  19: 1024 op, 2257.00 ns, 2.2041 ns/op
+OverheadActual  20: 1024 op, 2818.00 ns, 2.7520 ns/op
+
+WorkloadWarmup   1: 1024 op, 518332371.00 ns, 506.1840 us/op
+WorkloadWarmup   2: 1024 op, 502093237.00 ns, 490.3254 us/op
+WorkloadWarmup   3: 1024 op, 498963851.00 ns, 487.2694 us/op
+
+// BeforeActualRun
+WorkloadActual   1: 1024 op, 496784777.00 ns, 485.1414 us/op
+WorkloadActual   2: 1024 op, 501339856.00 ns, 489.5897 us/op
+WorkloadActual   3: 1024 op, 511435266.00 ns, 499.4485 us/op
+
+// AfterActualRun
+WorkloadResult   1: 1024 op, 496782263.50 ns, 485.1389 us/op
+WorkloadResult   2: 1024 op, 501337342.50 ns, 489.5872 us/op
+WorkloadResult   3: 1024 op, 511432752.50 ns, 499.4460 us/op
+// GC:  0 0 0 736 1024
+// Threading:  0 0 1024
+
+// AfterAll
+// Benchmark Process 83609 has exited with code 0.
+
+Mean = 491.391 μs, StdErr = 4.227 μs (0.86%), N = 3, StdDev = 7.322 μs
+Min = 485.139 μs, Q1 = 487.363 μs, Median = 489.587 μs, Q3 = 494.517 μs, Max = 499.446 μs
+IQR = 7.154 μs, LowerFence = 476.633 μs, UpperFence = 505.247 μs
+ConfidenceInterval = [357.809 μs; 624.973 μs] (CI 99.9%), Margin = 133.582 μs (27.18% of Mean)
+Skewness = 0.23, Kurtosis = 0.67, MValue = 2
+
+// ** Remained 9 (50.0 %) benchmark(s) to run. Estimated finish 2026-03-18 19:56 (0h 0m from now) **
+// **************************
+// Benchmark: FuzzyMatcherBenchmarks.OptimizedTop1Score: ShortRun(IterationCount=3, LaunchCount=1, WarmupCount=3) [Query=eventgrid topic list]
+// *** Execute ***
+// Launch: 1 / 1
+// Execute: dotnet 227a09a7-c56f-4913-9995-b4716dfb7f28.dll --anonymousPipes 105 114 --benchmarkName "AsciiFuzzyBench.Benchmarks.FuzzyMatcherBenchmarks.OptimizedTop1Score(Query: \"eventgrid topic list\")" --job ShortRun --benchmarkId 9 in /home/mikae/sndboxcp/AsciiFuzzyBench/bin/Release/net10.0/227a09a7-c56f-4913-9995-b4716dfb7f28/bin/Release/net10.0
+// Failed to set up high priority (Permission denied). In order to run benchmarks with high priority, make sure you have the right permissions.
+// BeforeAnythingElse
+
+// Benchmark Process Environment Information:
+// BenchmarkDotNet v0.14.0
+// Runtime=.NET 10.0.3 (10.0.326.7603), X64 RyuJIT AVX-512F+CD+BW+DQ+VL+VBMI
+// GC=Concurrent Workstation
+// HardwareIntrinsics=AVX-512F+CD+BW+DQ+VL+VBMI,AES,BMI1,BMI2,FMA,LZCNT,PCLMUL,POPCNT VectorSize=256
+// Job: ShortRun(IterationCount=3, LaunchCount=1, WarmupCount=3)
+
+OverheadJitting  1: 1 op, 413663.00 ns, 413.6630 us/op
+WorkloadJitting  1: 1 op, 373382.00 ns, 373.3820 us/op
+
+OverheadJitting  2: 16 op, 542356.00 ns, 33.8973 us/op
+WorkloadJitting  2: 16 op, 1929626.00 ns, 120.6016 us/op
+
+WorkloadPilot    1: 16 op, 1126988.00 ns, 70.4368 us/op
+WorkloadPilot    2: 32 op, 2238030.00 ns, 69.9384 us/op
+WorkloadPilot    3: 64 op, 3917932.00 ns, 61.2177 us/op
+WorkloadPilot    4: 128 op, 7764584.00 ns, 60.6608 us/op
+WorkloadPilot    5: 256 op, 14353572.00 ns, 56.0686 us/op
+WorkloadPilot    6: 512 op, 26088246.00 ns, 50.9536 us/op
+WorkloadPilot    7: 1024 op, 51407406.00 ns, 50.2025 us/op
+WorkloadPilot    8: 2048 op, 100884783.00 ns, 49.2601 us/op
+WorkloadPilot    9: 4096 op, 119606734.00 ns, 29.2009 us/op
+WorkloadPilot   10: 8192 op, 83253981.00 ns, 10.1628 us/op
+WorkloadPilot   11: 16384 op, 188788536.00 ns, 11.5227 us/op
+WorkloadPilot   12: 32768 op, 340283585.00 ns, 10.3846 us/op
+WorkloadPilot   13: 65536 op, 704510619.00 ns, 10.7500 us/op
+
+OverheadWarmup   1: 65536 op, 116604.00 ns, 1.7792 ns/op
+OverheadWarmup   2: 65536 op, 110804.00 ns, 1.6907 ns/op
+OverheadWarmup   3: 65536 op, 110623.00 ns, 1.6880 ns/op
+OverheadWarmup   4: 65536 op, 113874.00 ns, 1.7376 ns/op
+OverheadWarmup   5: 65536 op, 110233.00 ns, 1.6820 ns/op
+OverheadWarmup   6: 65536 op, 117448.00 ns, 1.7921 ns/op
+OverheadWarmup   7: 65536 op, 115596.00 ns, 1.7639 ns/op
+
+OverheadActual   1: 65536 op, 119107.00 ns, 1.8174 ns/op
+OverheadActual   2: 65536 op, 115411.00 ns, 1.7610 ns/op
+OverheadActual   3: 65536 op, 115756.00 ns, 1.7663 ns/op
+OverheadActual   4: 65536 op, 115114.00 ns, 1.7565 ns/op
+OverheadActual   5: 65536 op, 119510.00 ns, 1.8236 ns/op
+OverheadActual   6: 65536 op, 139466.00 ns, 2.1281 ns/op
+OverheadActual   7: 65536 op, 114685.00 ns, 1.7500 ns/op
+OverheadActual   8: 65536 op, 114557.00 ns, 1.7480 ns/op
+OverheadActual   9: 65536 op, 114547.00 ns, 1.7478 ns/op
+OverheadActual  10: 65536 op, 114625.00 ns, 1.7490 ns/op
+OverheadActual  11: 65536 op, 114638.00 ns, 1.7492 ns/op
+OverheadActual  12: 65536 op, 110184.00 ns, 1.6813 ns/op
+OverheadActual  13: 65536 op, 110198.00 ns, 1.6815 ns/op
+OverheadActual  14: 65536 op, 110225.00 ns, 1.6819 ns/op
+OverheadActual  15: 65536 op, 117161.00 ns, 1.7877 ns/op
+
+WorkloadWarmup   1: 65536 op, 682953764.00 ns, 10.4210 us/op
+WorkloadWarmup   2: 65536 op, 671914354.00 ns, 10.2526 us/op
+WorkloadWarmup   3: 65536 op, 681821539.00 ns, 10.4038 us/op
+
+// BeforeActualRun
+WorkloadActual   1: 65536 op, 708205179.00 ns, 10.8064 us/op
+WorkloadActual   2: 65536 op, 699766940.00 ns, 10.6776 us/op
+WorkloadActual   3: 65536 op, 723798237.00 ns, 11.0443 us/op
+
+// AfterActualRun
+WorkloadResult   1: 65536 op, 708090494.00 ns, 10.8046 us/op
+WorkloadResult   2: 65536 op, 699652255.00 ns, 10.6758 us/op
+WorkloadResult   3: 65536 op, 723683552.00 ns, 11.0425 us/op
+// GC:  0 0 0 736 65536
+// Threading:  0 0 65536
+
+// AfterAll
+// Benchmark Process 83647 has exited with code 0.
+
+Mean = 10.841 μs, StdErr = 0.107 μs (0.99%), N = 3, StdDev = 0.186 μs
+Min = 10.676 μs, Q1 = 10.740 μs, Median = 10.805 μs, Q3 = 10.924 μs, Max = 11.043 μs
+IQR = 0.183 μs, LowerFence = 10.465 μs, UpperFence = 11.199 μs
+ConfidenceInterval = [7.447 μs; 14.235 μs] (CI 99.9%), Margin = 3.394 μs (31.31% of Mean)
+Skewness = 0.19, Kurtosis = 0.67, MValue = 2
+
+// ** Remained 8 (44.4 %) benchmark(s) to run. Estimated finish 2026-03-18 19:56 (0h 0m from now) **
+// **************************
+// Benchmark: FuzzyMatcherBenchmarks.BaselineTop1Score: ShortRun(IterationCount=3, LaunchCount=1, WarmupCount=3) [Query=keyvault sec set]
+// *** Execute ***
+// Launch: 1 / 1
+// Execute: dotnet 227a09a7-c56f-4913-9995-b4716dfb7f28.dll --anonymousPipes 105 114 --benchmarkName "AsciiFuzzyBench.Benchmarks.FuzzyMatcherBenchmarks.BaselineTop1Score(Query: \"keyvault sec set\")" --job ShortRun --benchmarkId 10 in /home/mikae/sndboxcp/AsciiFuzzyBench/bin/Release/net10.0/227a09a7-c56f-4913-9995-b4716dfb7f28/bin/Release/net10.0
+// Failed to set up high priority (Permission denied). In order to run benchmarks with high priority, make sure you have the right permissions.
+// BeforeAnythingElse
+
+// Benchmark Process Environment Information:
+// BenchmarkDotNet v0.14.0
+// Runtime=.NET 10.0.3 (10.0.326.7603), X64 RyuJIT AVX-512F+CD+BW+DQ+VL+VBMI
+// GC=Concurrent Workstation
+// HardwareIntrinsics=AVX-512F+CD+BW+DQ+VL+VBMI,AES,BMI1,BMI2,FMA,LZCNT,PCLMUL,POPCNT VectorSize=256
+// Job: ShortRun(IterationCount=3, LaunchCount=1, WarmupCount=3)
+
+OverheadJitting  1: 1 op, 248629.00 ns, 248.6290 us/op
+WorkloadJitting  1: 1 op, 5222057.00 ns, 5.2221 ms/op
+
+OverheadJitting  2: 16 op, 453652.00 ns, 28.3533 us/op
+WorkloadJitting  2: 16 op, 56086348.00 ns, 3.5054 ms/op
+
+WorkloadPilot    1: 16 op, 54975856.00 ns, 3.4360 ms/op
+WorkloadPilot    2: 32 op, 106726253.00 ns, 3.3352 ms/op
+WorkloadPilot    3: 64 op, 27079433.00 ns, 423.1161 us/op
+WorkloadPilot    4: 128 op, 52642597.00 ns, 411.2703 us/op
+WorkloadPilot    5: 256 op, 109460389.00 ns, 427.5796 us/op
+WorkloadPilot    6: 512 op, 212562800.00 ns, 415.1617 us/op
+WorkloadPilot    7: 1024 op, 431260554.00 ns, 421.1529 us/op
+WorkloadPilot    8: 2048 op, 857831032.00 ns, 418.8628 us/op
+
+OverheadWarmup   1: 2048 op, 6263.00 ns, 3.0581 ns/op
+OverheadWarmup   2: 2048 op, 4645.00 ns, 2.2681 ns/op
+OverheadWarmup   3: 2048 op, 3857.00 ns, 1.8833 ns/op
+OverheadWarmup   4: 2048 op, 3910.00 ns, 1.9092 ns/op
+OverheadWarmup   5: 2048 op, 3866.00 ns, 1.8877 ns/op
+OverheadWarmup   6: 2048 op, 3862.00 ns, 1.8857 ns/op
+OverheadWarmup   7: 2048 op, 3853.00 ns, 1.8813 ns/op
+OverheadWarmup   8: 2048 op, 3903.00 ns, 1.9058 ns/op
+OverheadWarmup   9: 2048 op, 3897.00 ns, 1.9028 ns/op
+
+OverheadActual   1: 2048 op, 4147.00 ns, 2.0249 ns/op
+OverheadActual   2: 2048 op, 4798.00 ns, 2.3428 ns/op
+OverheadActual   3: 2048 op, 4121.00 ns, 2.0122 ns/op
+OverheadActual   4: 2048 op, 3905.00 ns, 1.9067 ns/op
+OverheadActual   5: 2048 op, 3925.00 ns, 1.9165 ns/op
+OverheadActual   6: 2048 op, 4227.00 ns, 2.0640 ns/op
+OverheadActual   7: 2048 op, 4142.00 ns, 2.0225 ns/op
+OverheadActual   8: 2048 op, 4507.00 ns, 2.2007 ns/op
+OverheadActual   9: 2048 op, 3824.00 ns, 1.8672 ns/op
+OverheadActual  10: 2048 op, 3924.00 ns, 1.9160 ns/op
+OverheadActual  11: 2048 op, 3877.00 ns, 1.8931 ns/op
+OverheadActual  12: 2048 op, 3863.00 ns, 1.8862 ns/op
+OverheadActual  13: 2048 op, 3868.00 ns, 1.8887 ns/op
+OverheadActual  14: 2048 op, 4978.00 ns, 2.4307 ns/op
+OverheadActual  15: 2048 op, 4037.00 ns, 1.9712 ns/op
+OverheadActual  16: 2048 op, 5153.00 ns, 2.5161 ns/op
+OverheadActual  17: 2048 op, 4111.00 ns, 2.0073 ns/op
+OverheadActual  18: 2048 op, 4039.00 ns, 1.9722 ns/op
+
+WorkloadWarmup   1: 2048 op, 865409689.00 ns, 422.5633 us/op
+WorkloadWarmup   2: 2048 op, 869505193.00 ns, 424.5631 us/op
+WorkloadWarmup   3: 2048 op, 881958650.00 ns, 430.6439 us/op
+
+// BeforeActualRun
+WorkloadActual   1: 2048 op, 858865693.00 ns, 419.3680 us/op
+WorkloadActual   2: 2048 op, 867866041.00 ns, 423.7627 us/op
+WorkloadActual   3: 2048 op, 860959402.00 ns, 420.3903 us/op
+
+// AfterActualRun
+WorkloadResult   1: 2048 op, 858861618.00 ns, 419.3660 us/op
+WorkloadResult   2: 2048 op, 867861966.00 ns, 423.7607 us/op
+WorkloadResult   3: 2048 op, 860955327.00 ns, 420.3883 us/op
+// GC:  0 0 0 736 2048
+// Threading:  0 0 2048
+
+// AfterAll
+// Benchmark Process 83675 has exited with code 0.
+
+Mean = 421.172 μs, StdErr = 1.328 μs (0.32%), N = 3, StdDev = 2.300 μs
+Min = 419.366 μs, Q1 = 419.877 μs, Median = 420.388 μs, Q3 = 422.075 μs, Max = 423.761 μs
+IQR = 2.197 μs, LowerFence = 416.581 μs, UpperFence = 425.371 μs
+ConfidenceInterval = [379.217 μs; 463.127 μs] (CI 99.9%), Margin = 41.955 μs (9.96% of Mean)
+Skewness = 0.3, Kurtosis = 0.67, MValue = 2
+
+// ** Remained 7 (38.9 %) benchmark(s) to run. Estimated finish 2026-03-18 19:56 (0h 0m from now) **
+// **************************
+// Benchmark: FuzzyMatcherBenchmarks.OptimizedTop1Score: ShortRun(IterationCount=3, LaunchCount=1, WarmupCount=3) [Query=keyvault sec set]
+// *** Execute ***
+// Launch: 1 / 1
+// Execute: dotnet 227a09a7-c56f-4913-9995-b4716dfb7f28.dll --anonymousPipes 105 114 --benchmarkName "AsciiFuzzyBench.Benchmarks.FuzzyMatcherBenchmarks.OptimizedTop1Score(Query: \"keyvault sec set\")" --job ShortRun --benchmarkId 11 in /home/mikae/sndboxcp/AsciiFuzzyBench/bin/Release/net10.0/227a09a7-c56f-4913-9995-b4716dfb7f28/bin/Release/net10.0
+// Failed to set up high priority (Permission denied). In order to run benchmarks with high priority, make sure you have the right permissions.
+// BeforeAnythingElse
+
+// Benchmark Process Environment Information:
+// BenchmarkDotNet v0.14.0
+// Runtime=.NET 10.0.3 (10.0.326.7603), X64 RyuJIT AVX-512F+CD+BW+DQ+VL+VBMI
+// GC=Concurrent Workstation
+// HardwareIntrinsics=AVX-512F+CD+BW+DQ+VL+VBMI,AES,BMI1,BMI2,FMA,LZCNT,PCLMUL,POPCNT VectorSize=256
+// Job: ShortRun(IterationCount=3, LaunchCount=1, WarmupCount=3)
+
+OverheadJitting  1: 1 op, 304802.00 ns, 304.8020 us/op
+WorkloadJitting  1: 1 op, 367509.00 ns, 367.5090 us/op
+
+OverheadJitting  2: 16 op, 345728.00 ns, 21.6080 us/op
+WorkloadJitting  2: 16 op, 1231520.00 ns, 76.9700 us/op
+
+WorkloadPilot    1: 16 op, 793248.00 ns, 49.5780 us/op
+WorkloadPilot    2: 32 op, 1325442.00 ns, 41.4201 us/op
+WorkloadPilot    3: 64 op, 2701821.00 ns, 42.2160 us/op
+WorkloadPilot    4: 128 op, 4704546.00 ns, 36.7543 us/op
+WorkloadPilot    5: 256 op, 8992379.00 ns, 35.1265 us/op
+WorkloadPilot    6: 512 op, 16688397.00 ns, 32.5945 us/op
+WorkloadPilot    7: 1024 op, 33036284.00 ns, 32.2620 us/op
+WorkloadPilot    8: 2048 op, 65104286.00 ns, 31.7892 us/op
+WorkloadPilot    9: 4096 op, 90117662.00 ns, 22.0014 us/op
+WorkloadPilot   10: 8192 op, 77270724.00 ns, 9.4325 us/op
+WorkloadPilot   11: 16384 op, 138615395.00 ns, 8.4604 us/op
+WorkloadPilot   12: 32768 op, 284555436.00 ns, 8.6839 us/op
+WorkloadPilot   13: 65536 op, 583522776.00 ns, 8.9039 us/op
+
+OverheadWarmup   1: 65536 op, 109499.00 ns, 1.6708 ns/op
+OverheadWarmup   2: 65536 op, 142698.00 ns, 2.1774 ns/op
+OverheadWarmup   3: 65536 op, 112962.00 ns, 1.7237 ns/op
+OverheadWarmup   4: 65536 op, 141941.00 ns, 2.1658 ns/op
+OverheadWarmup   5: 65536 op, 120752.00 ns, 1.8425 ns/op
+
+OverheadActual   1: 65536 op, 118601.00 ns, 1.8097 ns/op
+OverheadActual   2: 65536 op, 113521.00 ns, 1.7322 ns/op
+OverheadActual   3: 65536 op, 122858.00 ns, 1.8747 ns/op
+OverheadActual   4: 65536 op, 124102.00 ns, 1.8936 ns/op
+OverheadActual   5: 65536 op, 120075.00 ns, 1.8322 ns/op
+OverheadActual   6: 65536 op, 125036.00 ns, 1.9079 ns/op
+OverheadActual   7: 65536 op, 125660.00 ns, 1.9174 ns/op
+OverheadActual   8: 65536 op, 115274.00 ns, 1.7589 ns/op
+OverheadActual   9: 65536 op, 116915.00 ns, 1.7840 ns/op
+OverheadActual  10: 65536 op, 118196.00 ns, 1.8035 ns/op
+OverheadActual  11: 65536 op, 120217.00 ns, 1.8344 ns/op
+OverheadActual  12: 65536 op, 119016.00 ns, 1.8160 ns/op
+OverheadActual  13: 65536 op, 133587.00 ns, 2.0384 ns/op
+OverheadActual  14: 65536 op, 118198.00 ns, 1.8036 ns/op
+OverheadActual  15: 65536 op, 118734.00 ns, 1.8117 ns/op
+
+WorkloadWarmup   1: 65536 op, 563308381.00 ns, 8.5954 us/op
+WorkloadWarmup   2: 65536 op, 560380915.00 ns, 8.5507 us/op
+WorkloadWarmup   3: 65536 op, 563607256.00 ns, 8.6000 us/op
+
+// BeforeActualRun
+WorkloadActual   1: 65536 op, 556497025.00 ns, 8.4915 us/op
+WorkloadActual   2: 65536 op, 564317380.00 ns, 8.6108 us/op
+WorkloadActual   3: 65536 op, 548673498.00 ns, 8.3721 us/op
+
+// AfterActualRun
+WorkloadResult   1: 65536 op, 556378009.00 ns, 8.4897 us/op
+WorkloadResult   2: 65536 op, 564198364.00 ns, 8.6090 us/op
+WorkloadResult   3: 65536 op, 548554482.00 ns, 8.3703 us/op
+// GC:  0 0 0 736 65536
+// Threading:  0 0 65536
+
+// AfterAll
+// Benchmark Process 83722 has exited with code 0.
+
+Mean = 8.490 μs, StdErr = 0.069 μs (0.81%), N = 3, StdDev = 0.119 μs
+Min = 8.370 μs, Q1 = 8.430 μs, Median = 8.490 μs, Q3 = 8.549 μs, Max = 8.609 μs
+IQR = 0.119 μs, LowerFence = 8.251 μs, UpperFence = 8.728 μs
+ConfidenceInterval = [6.312 μs; 10.667 μs] (CI 99.9%), Margin = 2.177 μs (25.65% of Mean)
+Skewness = -0, Kurtosis = 0.67, MValue = 2
+
+// ** Remained 6 (33.3 %) benchmark(s) to run. Estimated finish 2026-03-18 19:56 (0h 0m from now) **
+// **************************
+// Benchmark: FuzzyMatcherBenchmarks.BaselineTop1Score: ShortRun(IterationCount=3, LaunchCount=1, WarmupCount=3) [Query=netwo(...)reate [27]]
+// *** Execute ***
+// Launch: 1 / 1
+// Execute: dotnet 227a09a7-c56f-4913-9995-b4716dfb7f28.dll --anonymousPipes 105 114 --benchmarkName "AsciiFuzzyBench.Benchmarks.FuzzyMatcherBenchmarks.BaselineTop1Score(Query: \"network vnet peering create\")" --job ShortRun --benchmarkId 12 in /home/mikae/sndboxcp/AsciiFuzzyBench/bin/Release/net10.0/227a09a7-c56f-4913-9995-b4716dfb7f28/bin/Release/net10.0
+// Failed to set up high priority (Permission denied). In order to run benchmarks with high priority, make sure you have the right permissions.
+// BeforeAnythingElse
+
+// Benchmark Process Environment Information:
+// BenchmarkDotNet v0.14.0
+// Runtime=.NET 10.0.3 (10.0.326.7603), X64 RyuJIT AVX-512F+CD+BW+DQ+VL+VBMI
+// GC=Concurrent Workstation
+// HardwareIntrinsics=AVX-512F+CD+BW+DQ+VL+VBMI,AES,BMI1,BMI2,FMA,LZCNT,PCLMUL,POPCNT VectorSize=256
+// Job: ShortRun(IterationCount=3, LaunchCount=1, WarmupCount=3)
+
+OverheadJitting  1: 1 op, 221213.00 ns, 221.2130 us/op
+WorkloadJitting  1: 1 op, 5743945.00 ns, 5.7439 ms/op
+
+OverheadJitting  2: 16 op, 347892.00 ns, 21.7433 us/op
+WorkloadJitting  2: 16 op, 57928771.00 ns, 3.6205 ms/op
+
+WorkloadPilot    1: 16 op, 54555807.00 ns, 3.4097 ms/op
+WorkloadPilot    2: 32 op, 106190292.00 ns, 3.3184 ms/op
+WorkloadPilot    3: 64 op, 35011435.00 ns, 547.0537 us/op
+WorkloadPilot    4: 128 op, 63580601.00 ns, 496.7234 us/op
+WorkloadPilot    5: 256 op, 127447654.00 ns, 497.8424 us/op
+WorkloadPilot    6: 512 op, 250328977.00 ns, 488.9238 us/op
+WorkloadPilot    7: 1024 op, 510997947.00 ns, 499.0214 us/op
+
+OverheadWarmup   1: 1024 op, 3386.00 ns, 3.3066 ns/op
+OverheadWarmup   2: 1024 op, 2191.00 ns, 2.1396 ns/op
+OverheadWarmup   3: 1024 op, 2247.00 ns, 2.1943 ns/op
+OverheadWarmup   4: 1024 op, 2173.00 ns, 2.1221 ns/op
+OverheadWarmup   5: 1024 op, 2105.00 ns, 2.0557 ns/op
+OverheadWarmup   6: 1024 op, 2513.00 ns, 2.4541 ns/op
+OverheadWarmup   7: 1024 op, 2279.00 ns, 2.2256 ns/op
+
+OverheadActual   1: 1024 op, 2330.00 ns, 2.2754 ns/op
+OverheadActual   2: 1024 op, 2138.00 ns, 2.0879 ns/op
+OverheadActual   3: 1024 op, 2174.00 ns, 2.1230 ns/op
+OverheadActual   4: 1024 op, 2198.00 ns, 2.1465 ns/op
+OverheadActual   5: 1024 op, 2649.00 ns, 2.5869 ns/op
+OverheadActual   6: 1024 op, 2124.00 ns, 2.0742 ns/op
+OverheadActual   7: 1024 op, 2049.00 ns, 2.0010 ns/op
+OverheadActual   8: 1024 op, 2037.00 ns, 1.9893 ns/op
+OverheadActual   9: 1024 op, 2283.00 ns, 2.2295 ns/op
+OverheadActual  10: 1024 op, 2045.00 ns, 1.9971 ns/op
+OverheadActual  11: 1024 op, 2040.00 ns, 1.9922 ns/op
+OverheadActual  12: 1024 op, 2035.00 ns, 1.9873 ns/op
+OverheadActual  13: 1024 op, 2312.00 ns, 2.2578 ns/op
+OverheadActual  14: 1024 op, 2415.00 ns, 2.3584 ns/op
+OverheadActual  15: 1024 op, 2418.00 ns, 2.3613 ns/op
+OverheadActual  16: 1024 op, 2102.00 ns, 2.0527 ns/op
+OverheadActual  17: 1024 op, 3192.00 ns, 3.1172 ns/op
+OverheadActual  18: 1024 op, 2249.00 ns, 2.1963 ns/op
+OverheadActual  19: 1024 op, 2050.00 ns, 2.0020 ns/op
+OverheadActual  20: 1024 op, 2168.00 ns, 2.1172 ns/op
+
+WorkloadWarmup   1: 1024 op, 520740929.00 ns, 508.5361 us/op
+WorkloadWarmup   2: 1024 op, 514335780.00 ns, 502.2810 us/op
+WorkloadWarmup   3: 1024 op, 514858900.00 ns, 502.7919 us/op
+
+// BeforeActualRun
+WorkloadActual   1: 1024 op, 508789578.00 ns, 496.8648 us/op
+WorkloadActual   2: 1024 op, 515432234.00 ns, 503.3518 us/op
+WorkloadActual   3: 1024 op, 523068191.00 ns, 510.8088 us/op
+
+// AfterActualRun
+WorkloadResult   1: 1024 op, 508787407.00 ns, 496.8627 us/op
+WorkloadResult   2: 1024 op, 515430063.00 ns, 503.3497 us/op
+WorkloadResult   3: 1024 op, 523066020.00 ns, 510.8067 us/op
+// GC:  0 0 0 736 1024
+// Threading:  0 0 1024
+
+// AfterAll
+// Benchmark Process 83742 has exited with code 0.
+
+Mean = 503.673 μs, StdErr = 4.029 μs (0.80%), N = 3, StdDev = 6.978 μs
+Min = 496.863 μs, Q1 = 500.106 μs, Median = 503.350 μs, Q3 = 507.078 μs, Max = 510.807 μs
+IQR = 6.972 μs, LowerFence = 489.648 μs, UpperFence = 517.536 μs
+ConfidenceInterval = [376.376 μs; 630.970 μs] (CI 99.9%), Margin = 127.297 μs (25.27% of Mean)
+Skewness = 0.05, Kurtosis = 0.67, MValue = 2
+
+// ** Remained 5 (27.8 %) benchmark(s) to run. Estimated finish 2026-03-18 19:56 (0h 0m from now) **
+// **************************
+// Benchmark: FuzzyMatcherBenchmarks.OptimizedTop1Score: ShortRun(IterationCount=3, LaunchCount=1, WarmupCount=3) [Query=netwo(...)reate [27]]
+// *** Execute ***
+// Launch: 1 / 1
+// Execute: dotnet 227a09a7-c56f-4913-9995-b4716dfb7f28.dll --anonymousPipes 105 114 --benchmarkName "AsciiFuzzyBench.Benchmarks.FuzzyMatcherBenchmarks.OptimizedTop1Score(Query: \"network vnet peering create\")" --job ShortRun --benchmarkId 13 in /home/mikae/sndboxcp/AsciiFuzzyBench/bin/Release/net10.0/227a09a7-c56f-4913-9995-b4716dfb7f28/bin/Release/net10.0
+// Failed to set up high priority (Permission denied). In order to run benchmarks with high priority, make sure you have the right permissions.
+// BeforeAnythingElse
+
+// Benchmark Process Environment Information:
+// BenchmarkDotNet v0.14.0
+// Runtime=.NET 10.0.3 (10.0.326.7603), X64 RyuJIT AVX-512F+CD+BW+DQ+VL+VBMI
+// GC=Concurrent Workstation
+// HardwareIntrinsics=AVX-512F+CD+BW+DQ+VL+VBMI,AES,BMI1,BMI2,FMA,LZCNT,PCLMUL,POPCNT VectorSize=256
+// Job: ShortRun(IterationCount=3, LaunchCount=1, WarmupCount=3)
+
+OverheadJitting  1: 1 op, 254971.00 ns, 254.9710 us/op
+WorkloadJitting  1: 1 op, 367273.00 ns, 367.2730 us/op
+
+OverheadJitting  2: 16 op, 274247.00 ns, 17.1404 us/op
+WorkloadJitting  2: 16 op, 1622777.00 ns, 101.4236 us/op
+
+WorkloadPilot    1: 16 op, 846448.00 ns, 52.9030 us/op
+WorkloadPilot    2: 32 op, 1809505.00 ns, 56.5470 us/op
+WorkloadPilot    3: 64 op, 3407784.00 ns, 53.2466 us/op
+WorkloadPilot    4: 128 op, 7092461.00 ns, 55.4099 us/op
+WorkloadPilot    5: 256 op, 12144678.00 ns, 47.4401 us/op
+WorkloadPilot    6: 512 op, 24311614.00 ns, 47.4836 us/op
+WorkloadPilot    7: 1024 op, 43888868.00 ns, 42.8602 us/op
+WorkloadPilot    8: 2048 op, 87637903.00 ns, 42.7919 us/op
+WorkloadPilot    9: 4096 op, 63929493.00 ns, 15.6078 us/op
+WorkloadPilot   10: 8192 op, 74402573.00 ns, 9.0823 us/op
+WorkloadPilot   11: 16384 op, 159943158.00 ns, 9.7622 us/op
+WorkloadPilot   12: 32768 op, 304603253.00 ns, 9.2958 us/op
+WorkloadPilot   13: 65536 op, 604103732.00 ns, 9.2179 us/op
+
+OverheadWarmup   1: 65536 op, 113244.00 ns, 1.7280 ns/op
+OverheadWarmup   2: 65536 op, 112821.00 ns, 1.7215 ns/op
+OverheadWarmup   3: 65536 op, 115518.00 ns, 1.7627 ns/op
+OverheadWarmup   4: 65536 op, 115684.00 ns, 1.7652 ns/op
+OverheadWarmup   5: 65536 op, 111124.00 ns, 1.6956 ns/op
+OverheadWarmup   6: 65536 op, 119075.00 ns, 1.8169 ns/op
+OverheadWarmup   7: 65536 op, 118869.00 ns, 1.8138 ns/op
+
+OverheadActual   1: 65536 op, 116383.00 ns, 1.7759 ns/op
+OverheadActual   2: 65536 op, 112582.00 ns, 1.7179 ns/op
+OverheadActual   3: 65536 op, 108827.00 ns, 1.6606 ns/op
+OverheadActual   4: 65536 op, 119498.00 ns, 1.8234 ns/op
+OverheadActual   5: 65536 op, 109641.00 ns, 1.6730 ns/op
+OverheadActual   6: 65536 op, 114314.00 ns, 1.7443 ns/op
+OverheadActual   7: 65536 op, 112522.00 ns, 1.7169 ns/op
+OverheadActual   8: 65536 op, 113322.00 ns, 1.7292 ns/op
+OverheadActual   9: 65536 op, 114124.00 ns, 1.7414 ns/op
+OverheadActual  10: 65536 op, 113364.00 ns, 1.7298 ns/op
+OverheadActual  11: 65536 op, 113287.00 ns, 1.7286 ns/op
+OverheadActual  12: 65536 op, 112714.00 ns, 1.7199 ns/op
+OverheadActual  13: 65536 op, 126754.00 ns, 1.9341 ns/op
+OverheadActual  14: 65536 op, 114153.00 ns, 1.7418 ns/op
+OverheadActual  15: 65536 op, 116066.00 ns, 1.7710 ns/op
+
+WorkloadWarmup   1: 65536 op, 608139809.00 ns, 9.2795 us/op
+WorkloadWarmup   2: 65536 op, 618285452.00 ns, 9.4343 us/op
+WorkloadWarmup   3: 65536 op, 616059003.00 ns, 9.4003 us/op
+
+// BeforeActualRun
+WorkloadActual   1: 65536 op, 628791241.00 ns, 9.5946 us/op
+WorkloadActual   2: 65536 op, 621974196.00 ns, 9.4906 us/op
+WorkloadActual   3: 65536 op, 613413581.00 ns, 9.3599 us/op
+
+// AfterActualRun
+WorkloadResult   1: 65536 op, 628677877.00 ns, 9.5929 us/op
+WorkloadResult   2: 65536 op, 621860832.00 ns, 9.4888 us/op
+WorkloadResult   3: 65536 op, 613300217.00 ns, 9.3582 us/op
+// GC:  0 0 0 736 65536
+// Threading:  0 0 65536
+
+// AfterAll
+// Benchmark Process 83758 has exited with code 0.
+
+Mean = 9.480 μs, StdErr = 0.068 μs (0.72%), N = 3, StdDev = 0.118 μs
+Min = 9.358 μs, Q1 = 9.424 μs, Median = 9.489 μs, Q3 = 9.541 μs, Max = 9.593 μs
+IQR = 0.117 μs, LowerFence = 9.248 μs, UpperFence = 9.717 μs
+ConfidenceInterval = [7.335 μs; 11.625 μs] (CI 99.9%), Margin = 2.145 μs (22.63% of Mean)
+Skewness = -0.07, Kurtosis = 0.67, MValue = 2
+
+// ** Remained 4 (22.2 %) benchmark(s) to run. Estimated finish 2026-03-18 19:56 (0h 0m from now) **
+// **************************
+// Benchmark: FuzzyMatcherBenchmarks.BaselineTop1Score: ShortRun(IterationCount=3, LaunchCount=1, WarmupCount=3) [Query=stor acc show]
+// *** Execute ***
+// Launch: 1 / 1
+// Execute: dotnet 227a09a7-c56f-4913-9995-b4716dfb7f28.dll --anonymousPipes 105 114 --benchmarkName "AsciiFuzzyBench.Benchmarks.FuzzyMatcherBenchmarks.BaselineTop1Score(Query: \"stor acc show\")" --job ShortRun --benchmarkId 14 in /home/mikae/sndboxcp/AsciiFuzzyBench/bin/Release/net10.0/227a09a7-c56f-4913-9995-b4716dfb7f28/bin/Release/net10.0
+// Failed to set up high priority (Permission denied). In order to run benchmarks with high priority, make sure you have the right permissions.
+// BeforeAnythingElse
+
+// Benchmark Process Environment Information:
+// BenchmarkDotNet v0.14.0
+// Runtime=.NET 10.0.3 (10.0.326.7603), X64 RyuJIT AVX-512F+CD+BW+DQ+VL+VBMI
+// GC=Concurrent Workstation
+// HardwareIntrinsics=AVX-512F+CD+BW+DQ+VL+VBMI,AES,BMI1,BMI2,FMA,LZCNT,PCLMUL,POPCNT VectorSize=256
+// Job: ShortRun(IterationCount=3, LaunchCount=1, WarmupCount=3)
+
+OverheadJitting  1: 1 op, 250074.00 ns, 250.0740 us/op
+WorkloadJitting  1: 1 op, 6044398.00 ns, 6.0444 ms/op
+
+OverheadJitting  2: 16 op, 401991.00 ns, 25.1244 us/op
+WorkloadJitting  2: 16 op, 62891039.00 ns, 3.9307 ms/op
+
+WorkloadPilot    1: 16 op, 59498667.00 ns, 3.7187 ms/op
+WorkloadPilot    2: 32 op, 117655574.00 ns, 3.6767 ms/op
+WorkloadPilot    3: 64 op, 92448089.00 ns, 1.4445 ms/op
+WorkloadPilot    4: 128 op, 79479528.00 ns, 620.9338 us/op
+WorkloadPilot    5: 256 op, 147568749.00 ns, 576.4404 us/op
+WorkloadPilot    6: 512 op, 295159180.00 ns, 576.4828 us/op
+WorkloadPilot    7: 1024 op, 595117973.00 ns, 581.1699 us/op
+
+OverheadWarmup   1: 1024 op, 7042.00 ns, 6.8770 ns/op
+OverheadWarmup   2: 1024 op, 3278.00 ns, 3.2012 ns/op
+OverheadWarmup   3: 1024 op, 2320.00 ns, 2.2656 ns/op
+OverheadWarmup   4: 1024 op, 2604.00 ns, 2.5430 ns/op
+OverheadWarmup   5: 1024 op, 2450.00 ns, 2.3926 ns/op
+OverheadWarmup   6: 1024 op, 2346.00 ns, 2.2910 ns/op
+OverheadWarmup   7: 1024 op, 2261.00 ns, 2.2080 ns/op
+OverheadWarmup   8: 1024 op, 2338.00 ns, 2.2832 ns/op
+OverheadWarmup   9: 1024 op, 2277.00 ns, 2.2236 ns/op
+
+OverheadActual   1: 1024 op, 2549.00 ns, 2.4893 ns/op
+OverheadActual   2: 1024 op, 2783.00 ns, 2.7178 ns/op
+OverheadActual   3: 1024 op, 2590.00 ns, 2.5293 ns/op
+OverheadActual   4: 1024 op, 2231.00 ns, 2.1787 ns/op
+OverheadActual   5: 1024 op, 2659.00 ns, 2.5967 ns/op
+OverheadActual   6: 1024 op, 2262.00 ns, 2.2090 ns/op
+OverheadActual   7: 1024 op, 2280.00 ns, 2.2266 ns/op
+OverheadActual   8: 1024 op, 2248.00 ns, 2.1953 ns/op
+OverheadActual   9: 1024 op, 2397.00 ns, 2.3408 ns/op
+OverheadActual  10: 1024 op, 2394.00 ns, 2.3379 ns/op
+OverheadActual  11: 1024 op, 2334.00 ns, 2.2793 ns/op
+OverheadActual  12: 1024 op, 2431.00 ns, 2.3740 ns/op
+OverheadActual  13: 1024 op, 2295.00 ns, 2.2412 ns/op
+OverheadActual  14: 1024 op, 2243.00 ns, 2.1904 ns/op
+OverheadActual  15: 1024 op, 2278.00 ns, 2.2246 ns/op
+OverheadActual  16: 1024 op, 3511.00 ns, 3.4287 ns/op
+OverheadActual  17: 1024 op, 2632.00 ns, 2.5703 ns/op
+OverheadActual  18: 1024 op, 2232.00 ns, 2.1797 ns/op
+OverheadActual  19: 1024 op, 2185.00 ns, 2.1338 ns/op
+OverheadActual  20: 1024 op, 2117.00 ns, 2.0674 ns/op
+
+WorkloadWarmup   1: 1024 op, 581448396.00 ns, 567.8207 us/op
+WorkloadWarmup   2: 1024 op, 599310251.00 ns, 585.2639 us/op
+WorkloadWarmup   3: 1024 op, 587074005.00 ns, 573.3145 us/op
+
+// BeforeActualRun
+WorkloadActual   1: 1024 op, 593661990.00 ns, 579.7480 us/op
+WorkloadActual   2: 1024 op, 596609825.00 ns, 582.6268 us/op
+WorkloadActual   3: 1024 op, 586160349.00 ns, 572.4222 us/op
+
+// AfterActualRun
+WorkloadResult   1: 1024 op, 593659675.50 ns, 579.7458 us/op
+WorkloadResult   2: 1024 op, 596607510.50 ns, 582.6245 us/op
+WorkloadResult   3: 1024 op, 586158034.50 ns, 572.4200 us/op
+// GC:  0 0 0 736 1024
+// Threading:  0 0 1024
+
+// AfterAll
+// Benchmark Process 83777 has exited with code 0.
+
+Mean = 578.263 μs, StdErr = 3.038 μs (0.53%), N = 3, StdDev = 5.261 μs
+Min = 572.420 μs, Q1 = 576.083 μs, Median = 579.746 μs, Q3 = 581.185 μs, Max = 582.625 μs
+IQR = 5.102 μs, LowerFence = 568.429 μs, UpperFence = 588.839 μs
+ConfidenceInterval = [482.278 μs; 674.249 μs] (CI 99.9%), Margin = 95.986 μs (16.60% of Mean)
+Skewness = -0.26, Kurtosis = 0.67, MValue = 2
+
+// ** Remained 3 (16.7 %) benchmark(s) to run. Estimated finish 2026-03-18 19:56 (0h 0m from now) **
+// **************************
+// Benchmark: FuzzyMatcherBenchmarks.OptimizedTop1Score: ShortRun(IterationCount=3, LaunchCount=1, WarmupCount=3) [Query=stor acc show]
+// *** Execute ***
+// Launch: 1 / 1
+// Execute: dotnet 227a09a7-c56f-4913-9995-b4716dfb7f28.dll --anonymousPipes 105 114 --benchmarkName "AsciiFuzzyBench.Benchmarks.FuzzyMatcherBenchmarks.OptimizedTop1Score(Query: \"stor acc show\")" --job ShortRun --benchmarkId 15 in /home/mikae/sndboxcp/AsciiFuzzyBench/bin/Release/net10.0/227a09a7-c56f-4913-9995-b4716dfb7f28/bin/Release/net10.0
+// Failed to set up high priority (Permission denied). In order to run benchmarks with high priority, make sure you have the right permissions.
+// BeforeAnythingElse
+
+// Benchmark Process Environment Information:
+// BenchmarkDotNet v0.14.0
+// Runtime=.NET 10.0.3 (10.0.326.7603), X64 RyuJIT AVX-512F+CD+BW+DQ+VL+VBMI
+// GC=Concurrent Workstation
+// HardwareIntrinsics=AVX-512F+CD+BW+DQ+VL+VBMI,AES,BMI1,BMI2,FMA,LZCNT,PCLMUL,POPCNT VectorSize=256
+// Job: ShortRun(IterationCount=3, LaunchCount=1, WarmupCount=3)
+
+OverheadJitting  1: 1 op, 203359.00 ns, 203.3590 us/op
+WorkloadJitting  1: 1 op, 416922.00 ns, 416.9220 us/op
+
+OverheadJitting  2: 16 op, 285252.00 ns, 17.8283 us/op
+WorkloadJitting  2: 16 op, 3419255.00 ns, 213.7034 us/op
+
+WorkloadPilot    1: 16 op, 2246696.00 ns, 140.4185 us/op
+WorkloadPilot    2: 32 op, 4446184.00 ns, 138.9433 us/op
+WorkloadPilot    3: 64 op, 7991205.00 ns, 124.8626 us/op
+WorkloadPilot    4: 128 op, 15232044.00 ns, 119.0003 us/op
+WorkloadPilot    5: 256 op, 29030162.00 ns, 113.3991 us/op
+WorkloadPilot    6: 512 op, 56239555.00 ns, 109.8429 us/op
+WorkloadPilot    7: 1024 op, 92332253.00 ns, 90.1682 us/op
+WorkloadPilot    8: 2048 op, 50414992.00 ns, 24.6167 us/op
+WorkloadPilot    9: 4096 op, 93982395.00 ns, 22.9449 us/op
+WorkloadPilot   10: 8192 op, 202195782.00 ns, 24.6821 us/op
+WorkloadPilot   11: 16384 op, 385732395.00 ns, 23.5432 us/op
+WorkloadPilot   12: 32768 op, 796083070.00 ns, 24.2945 us/op
+
+OverheadWarmup   1: 32768 op, 63197.00 ns, 1.9286 ns/op
+OverheadWarmup   2: 32768 op, 56377.00 ns, 1.7205 ns/op
+OverheadWarmup   3: 32768 op, 60627.00 ns, 1.8502 ns/op
+OverheadWarmup   4: 32768 op, 56187.00 ns, 1.7147 ns/op
+OverheadWarmup   5: 32768 op, 64215.00 ns, 1.9597 ns/op
+OverheadWarmup   6: 32768 op, 61478.00 ns, 1.8762 ns/op
+
+OverheadActual   1: 32768 op, 59892.00 ns, 1.8278 ns/op
+OverheadActual   2: 32768 op, 58806.00 ns, 1.7946 ns/op
+OverheadActual   3: 32768 op, 55954.00 ns, 1.7076 ns/op
+OverheadActual   4: 32768 op, 57952.00 ns, 1.7686 ns/op
+OverheadActual   5: 32768 op, 58011.00 ns, 1.7704 ns/op
+OverheadActual   6: 32768 op, 57349.00 ns, 1.7502 ns/op
+OverheadActual   7: 32768 op, 62241.00 ns, 1.8994 ns/op
+OverheadActual   8: 32768 op, 57718.00 ns, 1.7614 ns/op
+OverheadActual   9: 32768 op, 62298.00 ns, 1.9012 ns/op
+OverheadActual  10: 32768 op, 57346.00 ns, 1.7501 ns/op
+OverheadActual  11: 32768 op, 58468.00 ns, 1.7843 ns/op
+OverheadActual  12: 32768 op, 77658.00 ns, 2.3699 ns/op
+OverheadActual  13: 32768 op, 58344.00 ns, 1.7805 ns/op
+OverheadActual  14: 32768 op, 57370.00 ns, 1.7508 ns/op
+OverheadActual  15: 32768 op, 58185.00 ns, 1.7757 ns/op
+
+WorkloadWarmup   1: 32768 op, 778064155.00 ns, 23.7446 us/op
+WorkloadWarmup   2: 32768 op, 770886386.00 ns, 23.5256 us/op
+WorkloadWarmup   3: 32768 op, 800993232.00 ns, 24.4444 us/op
+
+// BeforeActualRun
+WorkloadActual   1: 32768 op, 792078906.00 ns, 24.1723 us/op
+WorkloadActual   2: 32768 op, 766304146.00 ns, 23.3857 us/op
+WorkloadActual   3: 32768 op, 792570855.00 ns, 24.1873 us/op
+
+// AfterActualRun
+WorkloadResult   1: 32768 op, 792020721.00 ns, 24.1706 us/op
+WorkloadResult   2: 32768 op, 766245961.00 ns, 23.3840 us/op
+WorkloadResult   3: 32768 op, 792512670.00 ns, 24.1856 us/op
+// GC:  0 0 0 736 32768
+// Threading:  0 0 32768
+
+// AfterAll
+// Benchmark Process 83793 has exited with code 0.
+
+Mean = 23.913 μs, StdErr = 0.265 μs (1.11%), N = 3, StdDev = 0.459 μs
+Min = 23.384 μs, Q1 = 23.777 μs, Median = 24.171 μs, Q3 = 24.178 μs, Max = 24.186 μs
+IQR = 0.401 μs, LowerFence = 23.176 μs, UpperFence = 24.779 μs
+ConfidenceInterval = [15.548 μs; 32.279 μs] (CI 99.9%), Margin = 8.365 μs (34.98% of Mean)
+Skewness = -0.38, Kurtosis = 0.67, MValue = 2
+
+// ** Remained 2 (11.1 %) benchmark(s) to run. Estimated finish 2026-03-18 19:56 (0h 0m from now) **
+// **************************
+// Benchmark: FuzzyMatcherBenchmarks.BaselineTop1Score: ShortRun(IterationCount=3, LaunchCount=1, WarmupCount=3) [Query=webpu grp gr]
+// *** Execute ***
+// Launch: 1 / 1
+// Execute: dotnet 227a09a7-c56f-4913-9995-b4716dfb7f28.dll --anonymousPipes 105 114 --benchmarkName "AsciiFuzzyBench.Benchmarks.FuzzyMatcherBenchmarks.BaselineTop1Score(Query: \"webpu grp gr\")" --job ShortRun --benchmarkId 16 in /home/mikae/sndboxcp/AsciiFuzzyBench/bin/Release/net10.0/227a09a7-c56f-4913-9995-b4716dfb7f28/bin/Release/net10.0
+// Failed to set up high priority (Permission denied). In order to run benchmarks with high priority, make sure you have the right permissions.
+// BeforeAnythingElse
+
+// Benchmark Process Environment Information:
+// BenchmarkDotNet v0.14.0
+// Runtime=.NET 10.0.3 (10.0.326.7603), X64 RyuJIT AVX-512F+CD+BW+DQ+VL+VBMI
+// GC=Concurrent Workstation
+// HardwareIntrinsics=AVX-512F+CD+BW+DQ+VL+VBMI,AES,BMI1,BMI2,FMA,LZCNT,PCLMUL,POPCNT VectorSize=256
+// Job: ShortRun(IterationCount=3, LaunchCount=1, WarmupCount=3)
+
+OverheadJitting  1: 1 op, 338684.00 ns, 338.6840 us/op
+WorkloadJitting  1: 1 op, 5785233.00 ns, 5.7852 ms/op
+
+OverheadJitting  2: 16 op, 400894.00 ns, 25.0559 us/op
+WorkloadJitting  2: 16 op, 58868447.00 ns, 3.6793 ms/op
+
+WorkloadPilot    1: 16 op, 56857941.00 ns, 3.5536 ms/op
+WorkloadPilot    2: 32 op, 115872212.00 ns, 3.6210 ms/op
+WorkloadPilot    3: 64 op, 101783204.00 ns, 1.5904 ms/op
+WorkloadPilot    4: 128 op, 60939090.00 ns, 476.0866 us/op
+WorkloadPilot    5: 256 op, 121447907.00 ns, 474.4059 us/op
+WorkloadPilot    6: 512 op, 240953305.00 ns, 470.6119 us/op
+WorkloadPilot    7: 1024 op, 483803602.00 ns, 472.4645 us/op
+WorkloadPilot    8: 2048 op, 981368439.00 ns, 479.1838 us/op
+
+OverheadWarmup   1: 2048 op, 6450.00 ns, 3.1494 ns/op
+OverheadWarmup   2: 2048 op, 4284.00 ns, 2.0918 ns/op
+OverheadWarmup   3: 2048 op, 4046.00 ns, 1.9756 ns/op
+OverheadWarmup   4: 2048 op, 4042.00 ns, 1.9736 ns/op
+OverheadWarmup   5: 2048 op, 4133.00 ns, 2.0181 ns/op
+OverheadWarmup   6: 2048 op, 5093.00 ns, 2.4868 ns/op
+OverheadWarmup   7: 2048 op, 4358.00 ns, 2.1279 ns/op
+OverheadWarmup   8: 2048 op, 4462.00 ns, 2.1787 ns/op
+OverheadWarmup   9: 2048 op, 4187.00 ns, 2.0444 ns/op
+
+OverheadActual   1: 2048 op, 4263.00 ns, 2.0815 ns/op
+OverheadActual   2: 2048 op, 4232.00 ns, 2.0664 ns/op
+OverheadActual   3: 2048 op, 4571.00 ns, 2.2319 ns/op
+OverheadActual   4: 2048 op, 4132.00 ns, 2.0176 ns/op
+OverheadActual   5: 2048 op, 4166.00 ns, 2.0342 ns/op
+OverheadActual   6: 2048 op, 4203.00 ns, 2.0522 ns/op
+OverheadActual   7: 2048 op, 4079.00 ns, 1.9917 ns/op
+OverheadActual   8: 2048 op, 4043.00 ns, 1.9741 ns/op
+OverheadActual   9: 2048 op, 4035.00 ns, 1.9702 ns/op
+OverheadActual  10: 2048 op, 4130.00 ns, 2.0166 ns/op
+OverheadActual  11: 2048 op, 4886.00 ns, 2.3857 ns/op
+OverheadActual  12: 2048 op, 4432.00 ns, 2.1641 ns/op
+OverheadActual  13: 2048 op, 4366.00 ns, 2.1318 ns/op
+OverheadActual  14: 2048 op, 4310.00 ns, 2.1045 ns/op
+OverheadActual  15: 2048 op, 5754.00 ns, 2.8096 ns/op
+
+WorkloadWarmup   1: 2048 op, 960843526.00 ns, 469.1619 us/op
+WorkloadWarmup   2: 2048 op, 972416972.00 ns, 474.8130 us/op
+WorkloadWarmup   3: 2048 op, 971604277.00 ns, 474.4162 us/op
+
+// BeforeActualRun
+WorkloadActual   1: 2048 op, 949284245.00 ns, 463.5177 us/op
+WorkloadActual   2: 2048 op, 946620366.00 ns, 462.2170 us/op
+WorkloadActual   3: 2048 op, 916643842.00 ns, 447.5800 us/op
+
+// AfterActualRun
+WorkloadResult   1: 2048 op, 949280013.00 ns, 463.5156 us/op
+WorkloadResult   2: 2048 op, 946616134.00 ns, 462.2149 us/op
+WorkloadResult   3: 2048 op, 916639610.00 ns, 447.5779 us/op
+// GC:  0 0 0 736 2048
+// Threading:  0 0 2048
+
+// AfterAll
+// Benchmark Process 83820 has exited with code 0.
+
+Mean = 457.769 μs, StdErr = 5.110 μs (1.12%), N = 3, StdDev = 8.850 μs
+Min = 447.578 μs, Q1 = 454.896 μs, Median = 462.215 μs, Q3 = 462.865 μs, Max = 463.516 μs
+IQR = 7.969 μs, LowerFence = 442.943 μs, UpperFence = 474.819 μs
+ConfidenceInterval = [296.311 μs; 619.228 μs] (CI 99.9%), Margin = 161.458 μs (35.27% of Mean)
+Skewness = -0.38, Kurtosis = 0.67, MValue = 2
+
+// ** Remained 1 (5.6 %) benchmark(s) to run. Estimated finish 2026-03-18 19:56 (0h 0m from now) **
+// **************************
+// Benchmark: FuzzyMatcherBenchmarks.OptimizedTop1Score: ShortRun(IterationCount=3, LaunchCount=1, WarmupCount=3) [Query=webpu grp gr]
+// *** Execute ***
+// Launch: 1 / 1
+// Execute: dotnet 227a09a7-c56f-4913-9995-b4716dfb7f28.dll --anonymousPipes 105 114 --benchmarkName "AsciiFuzzyBench.Benchmarks.FuzzyMatcherBenchmarks.OptimizedTop1Score(Query: \"webpu grp gr\")" --job ShortRun --benchmarkId 17 in /home/mikae/sndboxcp/AsciiFuzzyBench/bin/Release/net10.0/227a09a7-c56f-4913-9995-b4716dfb7f28/bin/Release/net10.0
+// Failed to set up high priority (Permission denied). In order to run benchmarks with high priority, make sure you have the right permissions.
+// BeforeAnythingElse
+
+// Benchmark Process Environment Information:
+// BenchmarkDotNet v0.14.0
+// Runtime=.NET 10.0.3 (10.0.326.7603), X64 RyuJIT AVX-512F+CD+BW+DQ+VL+VBMI
+// GC=Concurrent Workstation
+// HardwareIntrinsics=AVX-512F+CD+BW+DQ+VL+VBMI,AES,BMI1,BMI2,FMA,LZCNT,PCLMUL,POPCNT VectorSize=256
+// Job: ShortRun(IterationCount=3, LaunchCount=1, WarmupCount=3)
+
+OverheadJitting  1: 1 op, 225234.00 ns, 225.2340 us/op
+WorkloadJitting  1: 1 op, 406430.00 ns, 406.4300 us/op
+
+OverheadJitting  2: 16 op, 409987.00 ns, 25.6242 us/op
+WorkloadJitting  2: 16 op, 943955.00 ns, 58.9972 us/op
+
+WorkloadPilot    1: 16 op, 581341.00 ns, 36.3338 us/op
+WorkloadPilot    2: 32 op, 1129293.00 ns, 35.2904 us/op
+WorkloadPilot    3: 64 op, 2256981.00 ns, 35.2653 us/op
+WorkloadPilot    4: 128 op, 3980284.00 ns, 31.0960 us/op
+WorkloadPilot    5: 256 op, 7662740.00 ns, 29.9326 us/op
+WorkloadPilot    6: 512 op, 14369938.00 ns, 28.0663 us/op
+WorkloadPilot    7: 1024 op, 28394701.00 ns, 27.7292 us/op
+WorkloadPilot    8: 2048 op, 56383720.00 ns, 27.5311 us/op
+WorkloadPilot    9: 4096 op, 38251967.00 ns, 9.3389 us/op
+WorkloadPilot   10: 8192 op, 71546299.00 ns, 8.7337 us/op
+WorkloadPilot   11: 16384 op, 145176891.00 ns, 8.8609 us/op
+WorkloadPilot   12: 32768 op, 304953129.00 ns, 9.3064 us/op
+WorkloadPilot   13: 65536 op, 586772935.00 ns, 8.9534 us/op
+
+OverheadWarmup   1: 65536 op, 111562.00 ns, 1.7023 ns/op
+OverheadWarmup   2: 65536 op, 110501.00 ns, 1.6861 ns/op
+OverheadWarmup   3: 65536 op, 117018.00 ns, 1.7856 ns/op
+OverheadWarmup   4: 65536 op, 109619.00 ns, 1.6727 ns/op
+OverheadWarmup   5: 65536 op, 119007.00 ns, 1.8159 ns/op
+OverheadWarmup   6: 65536 op, 116454.00 ns, 1.7769 ns/op
+
+OverheadActual   1: 65536 op, 114470.00 ns, 1.7467 ns/op
+OverheadActual   2: 65536 op, 114335.00 ns, 1.7446 ns/op
+OverheadActual   3: 65536 op, 116822.00 ns, 1.7826 ns/op
+OverheadActual   4: 65536 op, 119639.00 ns, 1.8255 ns/op
+OverheadActual   5: 65536 op, 122843.00 ns, 1.8744 ns/op
+OverheadActual   6: 65536 op, 116960.00 ns, 1.7847 ns/op
+OverheadActual   7: 65536 op, 114358.00 ns, 1.7450 ns/op
+OverheadActual   8: 65536 op, 114051.00 ns, 1.7403 ns/op
+OverheadActual   9: 65536 op, 114382.00 ns, 1.7453 ns/op
+OverheadActual  10: 65536 op, 114218.00 ns, 1.7428 ns/op
+OverheadActual  11: 65536 op, 122445.00 ns, 1.8684 ns/op
+OverheadActual  12: 65536 op, 114453.00 ns, 1.7464 ns/op
+OverheadActual  13: 65536 op, 114006.00 ns, 1.7396 ns/op
+OverheadActual  14: 65536 op, 117321.00 ns, 1.7902 ns/op
+OverheadActual  15: 65536 op, 115758.00 ns, 1.7663 ns/op
+
+WorkloadWarmup   1: 65536 op, 579711159.00 ns, 8.8457 us/op
+WorkloadWarmup   2: 65536 op, 587877706.00 ns, 8.9703 us/op
+WorkloadWarmup   3: 65536 op, 607459431.00 ns, 9.2691 us/op
+
+// BeforeActualRun
+WorkloadActual   1: 65536 op, 594025220.00 ns, 9.0641 us/op
+WorkloadActual   2: 65536 op, 595205072.00 ns, 9.0821 us/op
+WorkloadActual   3: 65536 op, 590461677.00 ns, 9.0097 us/op
+
+// AfterActualRun
+WorkloadResult   1: 65536 op, 593910750.00 ns, 9.0624 us/op
+WorkloadResult   2: 65536 op, 595090602.00 ns, 9.0804 us/op
+WorkloadResult   3: 65536 op, 590347207.00 ns, 9.0080 us/op
+// GC:  0 0 0 736 65536
+// Threading:  0 0 65536
+
+// AfterAll
+// Benchmark Process 83852 has exited with code 0.
+
+Mean = 9.050 μs, StdErr = 0.022 μs (0.24%), N = 3, StdDev = 0.038 μs
+Min = 9.008 μs, Q1 = 9.035 μs, Median = 9.062 μs, Q3 = 9.071 μs, Max = 9.080 μs
+IQR = 0.036 μs, LowerFence = 8.981 μs, UpperFence = 9.126 μs
+ConfidenceInterval = [8.363 μs; 9.738 μs] (CI 99.9%), Margin = 0.687 μs (7.60% of Mean)
+Skewness = -0.29, Kurtosis = 0.67, MValue = 2
+
+// ** Remained 0 (0.0 %) benchmark(s) to run. Estimated finish 2026-03-18 19:56 (0h 0m from now) **
+// ***** BenchmarkRunner: Finish  *****
+
+// * Export *
+  BenchmarkDotNet.Artifacts/results/AsciiFuzzyBench.Benchmarks.FuzzyMatcherBenchmarks-report.csv
+  BenchmarkDotNet.Artifacts/results/AsciiFuzzyBench.Benchmarks.FuzzyMatcherBenchmarks-report-github.md
+  BenchmarkDotNet.Artifacts/results/AsciiFuzzyBench.Benchmarks.FuzzyMatcherBenchmarks-report.html
+
+// * Detailed results *
+FuzzyMatcherBenchmarks.OptimizedTop1Score: ShortRun(IterationCount=3, LaunchCount=1, WarmupCount=3) [Query=compute vmss update]
+Runtime = .NET 10.0.3 (10.0.326.7603), X64 RyuJIT AVX-512F+CD+BW+DQ+VL+VBMI; GC = Concurrent Workstation
+Mean = 10.286 μs, StdErr = 0.120 μs (1.17%), N = 3, StdDev = 0.209 μs
+Min = 10.045 μs, Q1 = 10.219 μs, Median = 10.393 μs, Q3 = 10.406 μs, Max = 10.418 μs
+IQR = 0.187 μs, LowerFence = 9.939 μs, UpperFence = 10.686 μs
+ConfidenceInterval = [6.479 μs; 14.092 μs] (CI 99.9%), Margin = 3.806 μs (37.01% of Mean)
+Skewness = -0.38, Kurtosis = 0.67, MValue = 2
+-------------------- Histogram --------------------
+[10.042 μs ; 10.422 μs) | @@@
+---------------------------------------------------
+
+FuzzyMatcherBenchmarks.BaselineTop1Score: ShortRun(IterationCount=3, LaunchCount=1, WarmupCount=3) [Query=compute vmss update]
+Runtime = .NET 10.0.3 (10.0.326.7603), X64 RyuJIT AVX-512F+CD+BW+DQ+VL+VBMI; GC = Concurrent Workstation
+Mean = 537.298 μs, StdErr = 16.275 μs (3.03%), N = 3, StdDev = 28.189 μs
+Min = 517.791 μs, Q1 = 521.138 μs, Median = 524.485 μs, Q3 = 547.052 μs, Max = 569.618 μs
+IQR = 25.914 μs, LowerFence = 482.268 μs, UpperFence = 585.922 μs
+ConfidenceInterval = [23.018 μs; 1,051.578 μs] (CI 99.9%), Margin = 514.280 μs (95.72% of Mean)
+Skewness = 0.36, Kurtosis = 0.67, MValue = 2
+-------------------- Histogram --------------------
+[492.138 μs ; 546.792 μs) | @@
+[546.792 μs ; 595.272 μs) | @
+---------------------------------------------------
+
+FuzzyMatcherBenchmarks.OptimizedTop1Score: ShortRun(IterationCount=3, LaunchCount=1, WarmupCount=3) [Query=cosmo(...)reate [30]]
+Runtime = .NET 10.0.3 (10.0.326.7603), X64 RyuJIT AVX-512F+CD+BW+DQ+VL+VBMI; GC = Concurrent Workstation
+Mean = 5.652 μs, StdErr = 0.083 μs (1.47%), N = 3, StdDev = 0.144 μs
+Min = 5.498 μs, Q1 = 5.586 μs, Median = 5.675 μs, Q3 = 5.728 μs, Max = 5.782 μs
+IQR = 0.142 μs, LowerFence = 5.373 μs, UpperFence = 5.942 μs
+ConfidenceInterval = [3.030 μs; 8.274 μs] (CI 99.9%), Margin = 2.622 μs (46.40% of Mean)
+Skewness = -0.16, Kurtosis = 0.67, MValue = 2
+-------------------- Histogram --------------------
+[5.367 μs ; 5.598 μs) | @
+[5.598 μs ; 5.859 μs) | @@
+---------------------------------------------------
+
+FuzzyMatcherBenchmarks.BaselineTop1Score: ShortRun(IterationCount=3, LaunchCount=1, WarmupCount=3) [Query=cosmo(...)reate [30]]
+Runtime = .NET 10.0.3 (10.0.326.7603), X64 RyuJIT AVX-512F+CD+BW+DQ+VL+VBMI; GC = Concurrent Workstation
+Mean = 605.354 μs, StdErr = 9.137 μs (1.51%), N = 3, StdDev = 15.826 μs
+Min = 587.156 μs, Q1 = 600.083 μs, Median = 613.010 μs, Q3 = 614.453 μs, Max = 615.897 μs
+IQR = 14.370 μs, LowerFence = 578.528 μs, UpperFence = 636.009 μs
+ConfidenceInterval = [316.629 μs; 894.080 μs] (CI 99.9%), Margin = 288.726 μs (47.70% of Mean)
+Skewness = -0.37, Kurtosis = 0.67, MValue = 2
+-------------------- Histogram --------------------
+[587.124 μs ; 615.929 μs) | @@@
+---------------------------------------------------
+
+FuzzyMatcherBenchmarks.OptimizedTop1Score: ShortRun(IterationCount=3, LaunchCount=1, WarmupCount=3) [Query=dataf(...)reate [27]]
+Runtime = .NET 10.0.3 (10.0.326.7603), X64 RyuJIT AVX-512F+CD+BW+DQ+VL+VBMI; GC = Concurrent Workstation
+Mean = 8.064 μs, StdErr = 0.110 μs (1.36%), N = 3, StdDev = 0.190 μs
+Min = 7.862 μs, Q1 = 7.977 μs, Median = 8.092 μs, Q3 = 8.165 μs, Max = 8.238 μs
+IQR = 0.188 μs, LowerFence = 7.694 μs, UpperFence = 8.448 μs
+ConfidenceInterval = [4.599 μs; 11.529 μs] (CI 99.9%), Margin = 3.465 μs (42.97% of Mean)
+Skewness = -0.15, Kurtosis = 0.67, MValue = 2
+-------------------- Histogram --------------------
+[7.689 μs ; 7.992 μs) | @
+[7.992 μs ; 8.338 μs) | @@
+---------------------------------------------------
+
+FuzzyMatcherBenchmarks.BaselineTop1Score: ShortRun(IterationCount=3, LaunchCount=1, WarmupCount=3) [Query=dataf(...)reate [27]]
+Runtime = .NET 10.0.3 (10.0.326.7603), X64 RyuJIT AVX-512F+CD+BW+DQ+VL+VBMI; GC = Concurrent Workstation
+Mean = 465.412 μs, StdErr = 4.527 μs (0.97%), N = 3, StdDev = 7.842 μs
+Min = 457.220 μs, Q1 = 461.694 μs, Median = 466.168 μs, Q3 = 469.508 μs, Max = 472.848 μs
+IQR = 7.814 μs, LowerFence = 449.973 μs, UpperFence = 481.230 μs
+ConfidenceInterval = [322.353 μs; 608.472 μs] (CI 99.9%), Margin = 143.059 μs (30.74% of Mean)
+Skewness = -0.1, Kurtosis = 0.67, MValue = 2
+-------------------- Histogram --------------------
+[450.084 μs ; 462.372 μs) | @
+[462.372 μs ; 476.645 μs) | @@
+---------------------------------------------------
+
+FuzzyMatcherBenchmarks.OptimizedTop1Score: ShortRun(IterationCount=3, LaunchCount=1, WarmupCount=3) [Query=dns zone a rec add]
+Runtime = .NET 10.0.3 (10.0.326.7603), X64 RyuJIT AVX-512F+CD+BW+DQ+VL+VBMI; GC = Concurrent Workstation
+Mean = 6.155 μs, StdErr = 0.121 μs (1.97%), N = 3, StdDev = 0.210 μs
+Min = 6.016 μs, Q1 = 6.035 μs, Median = 6.053 μs, Q3 = 6.225 μs, Max = 6.397 μs
+IQR = 0.190 μs, LowerFence = 5.749 μs, UpperFence = 6.510 μs
+ConfidenceInterval = [2.327 μs; 9.983 μs] (CI 99.9%), Margin = 3.828 μs (62.19% of Mean)
+Skewness = 0.37, Kurtosis = 0.67, MValue = 2
+-------------------- Histogram --------------------
+[6.016 μs ; 6.398 μs) | @@@
+---------------------------------------------------
+
+FuzzyMatcherBenchmarks.BaselineTop1Score: ShortRun(IterationCount=3, LaunchCount=1, WarmupCount=3) [Query=dns zone a rec add]
+Runtime = .NET 10.0.3 (10.0.326.7603), X64 RyuJIT AVX-512F+CD+BW+DQ+VL+VBMI; GC = Concurrent Workstation
+Mean = 539.900 μs, StdErr = 6.549 μs (1.21%), N = 3, StdDev = 11.343 μs
+Min = 529.137 μs, Q1 = 533.977 μs, Median = 538.818 μs, Q3 = 545.282 μs, Max = 551.746 μs
+IQR = 11.304 μs, LowerFence = 517.021 μs, UpperFence = 562.238 μs
+ConfidenceInterval = [332.957 μs; 746.843 μs] (CI 99.9%), Margin = 206.943 μs (38.33% of Mean)
+Skewness = 0.09, Kurtosis = 0.67, MValue = 2
+-------------------- Histogram --------------------
+[523.654 μs ; 544.300 μs) | @@
+[544.300 μs ; 562.069 μs) | @
+---------------------------------------------------
+
+FuzzyMatcherBenchmarks.OptimizedTop1Score: ShortRun(IterationCount=3, LaunchCount=1, WarmupCount=3) [Query=eventgrid topic list]
+Runtime = .NET 10.0.3 (10.0.326.7603), X64 RyuJIT AVX-512F+CD+BW+DQ+VL+VBMI; GC = Concurrent Workstation
+Mean = 10.841 μs, StdErr = 0.107 μs (0.99%), N = 3, StdDev = 0.186 μs
+Min = 10.676 μs, Q1 = 10.740 μs, Median = 10.805 μs, Q3 = 10.924 μs, Max = 11.043 μs
+IQR = 0.183 μs, LowerFence = 10.465 μs, UpperFence = 11.199 μs
+ConfidenceInterval = [7.447 μs; 14.235 μs] (CI 99.9%), Margin = 3.394 μs (31.31% of Mean)
+Skewness = 0.19, Kurtosis = 0.67, MValue = 2
+-------------------- Histogram --------------------
+[10.571 μs ; 10.910 μs) | @@
+[10.910 μs ; 11.212 μs) | @
+---------------------------------------------------
+
+FuzzyMatcherBenchmarks.BaselineTop1Score: ShortRun(IterationCount=3, LaunchCount=1, WarmupCount=3) [Query=eventgrid topic list]
+Runtime = .NET 10.0.3 (10.0.326.7603), X64 RyuJIT AVX-512F+CD+BW+DQ+VL+VBMI; GC = Concurrent Workstation
+Mean = 491.391 μs, StdErr = 4.227 μs (0.86%), N = 3, StdDev = 7.322 μs
+Min = 485.139 μs, Q1 = 487.363 μs, Median = 489.587 μs, Q3 = 494.517 μs, Max = 499.446 μs
+IQR = 7.154 μs, LowerFence = 476.633 μs, UpperFence = 505.247 μs
+ConfidenceInterval = [357.809 μs; 624.973 μs] (CI 99.9%), Margin = 133.582 μs (27.18% of Mean)
+Skewness = 0.23, Kurtosis = 0.67, MValue = 2
+-------------------- Histogram --------------------
+[480.700 μs ; 494.026 μs) | @@
+[494.026 μs ; 506.109 μs) | @
+---------------------------------------------------
+
+FuzzyMatcherBenchmarks.OptimizedTop1Score: ShortRun(IterationCount=3, LaunchCount=1, WarmupCount=3) [Query=keyvault sec set]
+Runtime = .NET 10.0.3 (10.0.326.7603), X64 RyuJIT AVX-512F+CD+BW+DQ+VL+VBMI; GC = Concurrent Workstation
+Mean = 8.490 μs, StdErr = 0.069 μs (0.81%), N = 3, StdDev = 0.119 μs
+Min = 8.370 μs, Q1 = 8.430 μs, Median = 8.490 μs, Q3 = 8.549 μs, Max = 8.609 μs
+IQR = 0.119 μs, LowerFence = 8.251 μs, UpperFence = 8.728 μs
+ConfidenceInterval = [6.312 μs; 10.667 μs] (CI 99.9%), Margin = 2.177 μs (25.65% of Mean)
+Skewness = -0, Kurtosis = 0.67, MValue = 2
+-------------------- Histogram --------------------
+[8.262 μs ; 8.441 μs) | @
+[8.441 μs ; 8.658 μs) | @@
+---------------------------------------------------
+
+FuzzyMatcherBenchmarks.BaselineTop1Score: ShortRun(IterationCount=3, LaunchCount=1, WarmupCount=3) [Query=keyvault sec set]
+Runtime = .NET 10.0.3 (10.0.326.7603), X64 RyuJIT AVX-512F+CD+BW+DQ+VL+VBMI; GC = Concurrent Workstation
+Mean = 421.172 μs, StdErr = 1.328 μs (0.32%), N = 3, StdDev = 2.300 μs
+Min = 419.366 μs, Q1 = 419.877 μs, Median = 420.388 μs, Q3 = 422.075 μs, Max = 423.761 μs
+IQR = 2.197 μs, LowerFence = 416.581 μs, UpperFence = 425.371 μs
+ConfidenceInterval = [379.217 μs; 463.127 μs] (CI 99.9%), Margin = 41.955 μs (9.96% of Mean)
+Skewness = 0.3, Kurtosis = 0.67, MValue = 2
+-------------------- Histogram --------------------
+[417.273 μs ; 424.076 μs) | @@@
+---------------------------------------------------
+
+FuzzyMatcherBenchmarks.OptimizedTop1Score: ShortRun(IterationCount=3, LaunchCount=1, WarmupCount=3) [Query=netwo(...)reate [27]]
+Runtime = .NET 10.0.3 (10.0.326.7603), X64 RyuJIT AVX-512F+CD+BW+DQ+VL+VBMI; GC = Concurrent Workstation
+Mean = 9.480 μs, StdErr = 0.068 μs (0.72%), N = 3, StdDev = 0.118 μs
+Min = 9.358 μs, Q1 = 9.424 μs, Median = 9.489 μs, Q3 = 9.541 μs, Max = 9.593 μs
+IQR = 0.117 μs, LowerFence = 9.248 μs, UpperFence = 9.717 μs
+ConfidenceInterval = [7.335 μs; 11.625 μs] (CI 99.9%), Margin = 2.145 μs (22.63% of Mean)
+Skewness = -0.07, Kurtosis = 0.67, MValue = 2
+-------------------- Histogram --------------------
+[9.251 μs ; 9.648 μs) | @@@
+---------------------------------------------------
+
+FuzzyMatcherBenchmarks.BaselineTop1Score: ShortRun(IterationCount=3, LaunchCount=1, WarmupCount=3) [Query=netwo(...)reate [27]]
+Runtime = .NET 10.0.3 (10.0.326.7603), X64 RyuJIT AVX-512F+CD+BW+DQ+VL+VBMI; GC = Concurrent Workstation
+Mean = 503.673 μs, StdErr = 4.029 μs (0.80%), N = 3, StdDev = 6.978 μs
+Min = 496.863 μs, Q1 = 500.106 μs, Median = 503.350 μs, Q3 = 507.078 μs, Max = 510.807 μs
+IQR = 6.972 μs, LowerFence = 489.648 μs, UpperFence = 517.536 μs
+ConfidenceInterval = [376.376 μs; 630.970 μs] (CI 99.9%), Margin = 127.297 μs (25.27% of Mean)
+Skewness = 0.05, Kurtosis = 0.67, MValue = 2
+-------------------- Histogram --------------------
+[493.756 μs ; 506.456 μs) | @@
+[506.456 μs ; 517.157 μs) | @
+---------------------------------------------------
+
+FuzzyMatcherBenchmarks.OptimizedTop1Score: ShortRun(IterationCount=3, LaunchCount=1, WarmupCount=3) [Query=stor acc show]
+Runtime = .NET 10.0.3 (10.0.326.7603), X64 RyuJIT AVX-512F+CD+BW+DQ+VL+VBMI; GC = Concurrent Workstation
+Mean = 23.913 μs, StdErr = 0.265 μs (1.11%), N = 3, StdDev = 0.459 μs
+Min = 23.384 μs, Q1 = 23.777 μs, Median = 24.171 μs, Q3 = 24.178 μs, Max = 24.186 μs
+IQR = 0.401 μs, LowerFence = 23.176 μs, UpperFence = 24.779 μs
+ConfidenceInterval = [15.548 μs; 32.279 μs] (CI 99.9%), Margin = 8.365 μs (34.98% of Mean)
+Skewness = -0.38, Kurtosis = 0.67, MValue = 2
+-------------------- Histogram --------------------
+[23.367 μs ; 24.202 μs) | @@@
+---------------------------------------------------
+
+FuzzyMatcherBenchmarks.BaselineTop1Score: ShortRun(IterationCount=3, LaunchCount=1, WarmupCount=3) [Query=stor acc show]
+Runtime = .NET 10.0.3 (10.0.326.7603), X64 RyuJIT AVX-512F+CD+BW+DQ+VL+VBMI; GC = Concurrent Workstation
+Mean = 578.263 μs, StdErr = 3.038 μs (0.53%), N = 3, StdDev = 5.261 μs
+Min = 572.420 μs, Q1 = 576.083 μs, Median = 579.746 μs, Q3 = 581.185 μs, Max = 582.625 μs
+IQR = 5.102 μs, LowerFence = 568.429 μs, UpperFence = 588.839 μs
+ConfidenceInterval = [482.278 μs; 674.249 μs] (CI 99.9%), Margin = 95.986 μs (16.60% of Mean)
+Skewness = -0.26, Kurtosis = 0.67, MValue = 2
+-------------------- Histogram --------------------
+[567.632 μs ; 587.413 μs) | @@@
+---------------------------------------------------
+
+FuzzyMatcherBenchmarks.OptimizedTop1Score: ShortRun(IterationCount=3, LaunchCount=1, WarmupCount=3) [Query=webpu grp gr]
+Runtime = .NET 10.0.3 (10.0.326.7603), X64 RyuJIT AVX-512F+CD+BW+DQ+VL+VBMI; GC = Concurrent Workstation
+Mean = 9.050 μs, StdErr = 0.022 μs (0.24%), N = 3, StdDev = 0.038 μs
+Min = 9.008 μs, Q1 = 9.035 μs, Median = 9.062 μs, Q3 = 9.071 μs, Max = 9.080 μs
+IQR = 0.036 μs, LowerFence = 8.981 μs, UpperFence = 9.126 μs
+ConfidenceInterval = [8.363 μs; 9.738 μs] (CI 99.9%), Margin = 0.687 μs (7.60% of Mean)
+Skewness = -0.29, Kurtosis = 0.67, MValue = 2
+-------------------- Histogram --------------------
+[8.974 μs ; 9.115 μs) | @@@
+---------------------------------------------------
+
+FuzzyMatcherBenchmarks.BaselineTop1Score: ShortRun(IterationCount=3, LaunchCount=1, WarmupCount=3) [Query=webpu grp gr]
+Runtime = .NET 10.0.3 (10.0.326.7603), X64 RyuJIT AVX-512F+CD+BW+DQ+VL+VBMI; GC = Concurrent Workstation
+Mean = 457.769 μs, StdErr = 5.110 μs (1.12%), N = 3, StdDev = 8.850 μs
+Min = 447.578 μs, Q1 = 454.896 μs, Median = 462.215 μs, Q3 = 462.865 μs, Max = 463.516 μs
+IQR = 7.969 μs, LowerFence = 442.943 μs, UpperFence = 474.819 μs
+ConfidenceInterval = [296.311 μs; 619.228 μs] (CI 99.9%), Margin = 161.458 μs (35.27% of Mean)
+Skewness = -0.38, Kurtosis = 0.67, MValue = 2
+-------------------- Histogram --------------------
+[447.493 μs ; 463.601 μs) | @@@
+---------------------------------------------------
+
+// * Summary *
+
+BenchmarkDotNet v0.14.0, Ubuntu 25.04 (Plucky Puffin) WSL
+11th Gen Intel Core i9-11900K 3.50GHz, 1 CPU, 16 logical and 8 physical cores
+.NET SDK 10.0.103
+  [Host]   : .NET 10.0.3 (10.0.326.7603), X64 RyuJIT AVX-512F+CD+BW+DQ+VL+VBMI
+  ShortRun : .NET 10.0.3 (10.0.326.7603), X64 RyuJIT AVX-512F+CD+BW+DQ+VL+VBMI
+
+Job=ShortRun  IterationCount=3  LaunchCount=1  
+WarmupCount=3  
+
+| Method             | Query                | Mean       | Error       | StdDev     | Ratio | RatioSD | Allocated | Alloc Ratio |
+|------------------- |--------------------- |-----------:|------------:|-----------:|------:|--------:|----------:|------------:|
+| OptimizedTop1Score | compute vmss update  |  10.286 μs |   3.8064 μs |  0.2086 μs |  0.02 |    0.00 |         - |          NA |
+| BaselineTop1Score  | compute vmss update  | 537.298 μs | 514.2800 μs | 28.1894 μs |  1.00 |    0.06 |         - |          NA |
+|                    |                      |            |             |            |       |         |           |             |
+| OptimizedTop1Score | cosmo(...)reate [30] |   5.652 μs |   2.6220 μs |  0.1437 μs | 0.009 |    0.00 |         - |          NA |
+| BaselineTop1Score  | cosmo(...)reate [30] | 605.354 μs | 288.7258 μs | 15.8260 μs | 1.000 |    0.03 |         - |          NA |
+|                    |                      |            |             |            |       |         |           |             |
+| OptimizedTop1Score | dataf(...)reate [27] |   8.064 μs |   3.4647 μs |  0.1899 μs |  0.02 |    0.00 |         - |          NA |
+| BaselineTop1Score  | dataf(...)reate [27] | 465.412 μs | 143.0593 μs |  7.8416 μs |  1.00 |    0.02 |         - |          NA |
+|                    |                      |            |             |            |       |         |           |             |
+| OptimizedTop1Score | dns zone a rec add   |   6.155 μs |   3.8280 μs |  0.2098 μs |  0.01 |    0.00 |         - |          NA |
+| BaselineTop1Score  | dns zone a rec add   | 539.900 μs | 206.9427 μs | 11.3432 μs |  1.00 |    0.03 |         - |          NA |
+|                    |                      |            |             |            |       |         |           |             |
+| OptimizedTop1Score | eventgrid topic list |  10.841 μs |   3.3939 μs |  0.1860 μs |  0.02 |    0.00 |         - |          NA |
+| BaselineTop1Score  | eventgrid topic list | 491.391 μs | 133.5820 μs |  7.3221 μs |  1.00 |    0.02 |         - |          NA |
+|                    |                      |            |             |            |       |         |           |             |
+| OptimizedTop1Score | keyvault sec set     |   8.490 μs |   2.1774 μs |  0.1194 μs |  0.02 |    0.00 |         - |          NA |
+| BaselineTop1Score  | keyvault sec set     | 421.172 μs |  41.9549 μs |  2.2997 μs |  1.00 |    0.01 |         - |          NA |
+|                    |                      |            |             |            |       |         |           |             |
+| OptimizedTop1Score | netwo(...)reate [27] |   9.480 μs |   2.1450 μs |  0.1176 μs |  0.02 |    0.00 |         - |          NA |
+| BaselineTop1Score  | netwo(...)reate [27] | 503.673 μs | 127.2974 μs |  6.9776 μs |  1.00 |    0.02 |         - |          NA |
+|                    |                      |            |             |            |       |         |           |             |
+| OptimizedTop1Score | stor acc show        |  23.913 μs |   8.3653 μs |  0.4585 μs |  0.04 |    0.00 |         - |          NA |
+| BaselineTop1Score  | stor acc show        | 578.263 μs |  95.9858 μs |  5.2613 μs |  1.00 |    0.01 |         - |          NA |
+|                    |                      |            |             |            |       |         |           |             |
+| OptimizedTop1Score | webpu grp gr         |   9.050 μs |   0.6875 μs |  0.0377 μs |  0.02 |    0.00 |         - |          NA |
+| BaselineTop1Score  | webpu grp gr         | 457.769 μs | 161.4583 μs |  8.8501 μs |  1.00 |    0.02 |         - |          NA |
+
+// * Legends *
+  Query       : Value of the 'Query' parameter
+  Mean        : Arithmetic mean of all measurements
+  Error       : Half of 99.9% confidence interval
+  StdDev      : Standard deviation of all measurements
+  Ratio       : Mean of the ratio distribution ([Current]/[Baseline])
+  RatioSD     : Standard deviation of the ratio distribution ([Current]/[Baseline])
+  Allocated   : Allocated memory per single operation (managed only, inclusive, 1KB = 1024B)
+  Alloc Ratio : Allocated memory ratio distribution ([Current]/[Baseline])
+  1 μs        : 1 Microsecond (0.000001 sec)
+
+// * Diagnostic Output - MemoryDiagnoser *
+
+
+// ***** BenchmarkRunner: End *****
+Run time: 00:01:56 (116.22 sec), executed benchmarks: 18
+
+Global total time: 00:02:06 (126.38 sec), executed benchmarks: 18
+// * Artifacts cleanup *
+Artifacts cleanup is finished

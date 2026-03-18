@@ -1,0 +1,81 @@
+// Validating benchmarks:
+// ***** BenchmarkRunner: Start   *****
+// ***** Found 8 benchmark(s) in total *****
+// ***** Building 1 exe(s) in Parallel: Start   *****
+// start dotnet  restore --nodeReuse:false /p:UseSharedCompilation=false /p:Deterministic=true /p:Optimize=true /p:ArtifactsPath="/home/mikae/sndbox/benchmarks/FuzzyMatcher.Benchmarks/bin/Release/net10.0/FuzzyMatcher.Benchmarks-IterationCount=15, LaunchCount=2, WarmupCount=10-1/" /p:OutDir="/home/mikae/sndbox/benchmarks/FuzzyMatcher.Benchmarks/bin/Release/net10.0/FuzzyMatcher.Benchmarks-IterationCount=15, LaunchCount=2, WarmupCount=10-1/bin/Release/net10.0/" /p:OutputPath="/home/mikae/sndbox/benchmarks/FuzzyMatcher.Benchmarks/bin/Release/net10.0/FuzzyMatcher.Benchmarks-IterationCount=15, LaunchCount=2, WarmupCount=10-1/bin/Release/net10.0/" /p:PublishDir="/home/mikae/sndbox/benchmarks/FuzzyMatcher.Benchmarks/bin/Release/net10.0/FuzzyMatcher.Benchmarks-IterationCount=15, LaunchCount=2, WarmupCount=10-1/publish/" in /home/mikae/sndbox/benchmarks/FuzzyMatcher.Benchmarks/bin/Release/net10.0/FuzzyMatcher.Benchmarks-IterationCount=15, LaunchCount=2, WarmupCount=10-1
+// command took 0.2 sec and exited with 1
+// ***** Done, took 00:00:00 (0.28 sec)   *****
+// Found 8 benchmarks:
+//   LayoutComparison.'string[]': IterationCount=15, LaunchCount=2, WarmupCount=10(IterationCount=15, LaunchCount=2, WarmupCount=10)
+//   LayoutComparison.contiguous: IterationCount=15, LaunchCount=2, WarmupCount=10(IterationCount=15, LaunchCount=2, WarmupCount=10)
+//   LayoutComparison.'string[]': IterationCount=15, LaunchCount=2, WarmupCount=10(IterationCount=15, LaunchCount=2, WarmupCount=10)
+//   LayoutComparison.contiguous: IterationCount=15, LaunchCount=2, WarmupCount=10(IterationCount=15, LaunchCount=2, WarmupCount=10)
+//   LayoutComparison.'string[]': IterationCount=15, LaunchCount=2, WarmupCount=10(IterationCount=15, LaunchCount=2, WarmupCount=10)
+//   LayoutComparison.contiguous: IterationCount=15, LaunchCount=2, WarmupCount=10(IterationCount=15, LaunchCount=2, WarmupCount=10)
+//   LayoutComparison.'string[]': IterationCount=15, LaunchCount=2, WarmupCount=10(IterationCount=15, LaunchCount=2, WarmupCount=10)
+//   LayoutComparison.contiguous: IterationCount=15, LaunchCount=2, WarmupCount=10(IterationCount=15, LaunchCount=2, WarmupCount=10)
+
+// Build Error: Standard output: 
+  
+ Standard error: 
+ MSBUILD : error MSB4177: Invalid property. The name " LaunchCount" contains an invalid character " ".
+
+// BenchmarkDotNet has failed to build the auto-generated boilerplate code.
+// It can be found in /home/mikae/sndbox/benchmarks/FuzzyMatcher.Benchmarks/bin/Release/net10.0/FuzzyMatcher.Benchmarks-IterationCount=15, LaunchCount=2, WarmupCount=10-1
+// Please follow the troubleshooting guide: https://benchmarkdotnet.org/articles/guides/troubleshooting.html
+
+// ** Remained 0 (0.0 %) benchmark(s) to run. Estimated finish 2026-03-18 22:31 (0h 0m from now) **
+// ***** BenchmarkRunner: Finish  *****
+
+// * Export *
+  BenchmarkDotNet.Artifacts/results/LayoutComparison-report.csv
+  BenchmarkDotNet.Artifacts/results/LayoutComparison-report-github.md
+  BenchmarkDotNet.Artifacts/results/LayoutComparison-report.html
+
+// * Detailed results *
+LayoutComparison.'string[]': IterationCount=15, LaunchCount=2, WarmupCount=10(IterationCount=15, LaunchCount=2, WarmupCount=10)
+Runtime = ; GC = 
+There are not any results runs
+
+// * Summary *
+
+BenchmarkDotNet v0.15.8, Linux Ubuntu 25.04 (Plucky Puffin)
+11th Gen Intel Core i9-11900K 3.50GHz, 1 CPU, 16 logical and 8 physical cores
+.NET SDK 10.0.103
+  [Host] : .NET 10.0.3 (10.0.3, 10.0.326.7603), X64 RyuJIT x86-64-v4
+
+Job=IterationCount=15, LaunchCount=2, WarmupCount=10  EnvironmentVariables=Empty  IterationCount=15  
+LaunchCount=2  WarmupCount=10  Categories=Full query  
+RatioSD=?  
+
+| Method     | Mean | Error | Ratio | Alloc Ratio |
+|----------- |-----:|------:|------:|------------:|
+| 'string[]' |   NA |    NA |     ? |           ? |
+
+Benchmarks with issues:
+  LayoutComparison.'string[]': IterationCount=15, LaunchCount=2, WarmupCount=10(IterationCount=15, LaunchCount=2, WarmupCount=10)
+
+// * Warnings *
+BaselineCustomAnalyzer
+  Summary -> A question mark '?' symbol indicates that it was not possible to compute the (Ratio, RatioSD, Alloc Ratio) column(s) because the baseline or benchmark could not be found, or the baseline value is too close to zero.
+
+// * Hints *
+HideColumnsAnalyser
+  Summary -> Hidden columns: RatioSD
+
+// * Legends *
+  Mean        : Arithmetic mean of all measurements
+  Error       : Half of 99.9% confidence interval
+  Ratio       : Mean of the ratio distribution ([Current]/[Baseline])
+  Alloc Ratio : Allocated memory ratio distribution ([Current]/[Baseline])
+  1 ns        : 1 Nanosecond (0.000000001 sec)
+
+// * Diagnostic Output - MemoryDiagnoser *
+
+
+// ***** BenchmarkRunner: End *****
+Run time: 00:00:00 (0.01 sec), executed benchmarks: 0
+
+Global total time: 00:00:00 (0.36 sec), executed benchmarks: 0
+// * Artifacts cleanup *
+Artifacts cleanup is finished

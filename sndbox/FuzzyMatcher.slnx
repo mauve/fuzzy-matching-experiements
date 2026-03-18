@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/benchmarks/">
+    <Project Path="benchmarks/FuzzyMatcher.Benchmarks/FuzzyMatcher.Benchmarks.csproj" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/FuzzyMatcher/FuzzyMatcher.csproj" />
+  </Folder>
+  <Folder Name="/test/">
+    <Project Path="test/FuzzyMatcher.Tests/FuzzyMatcher.Tests.csproj" />
+  </Folder>
+</Solution>

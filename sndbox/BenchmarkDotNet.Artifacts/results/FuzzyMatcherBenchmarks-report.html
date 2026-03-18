@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='utf-8' />
+<title>FuzzyMatcherBenchmarks-20260318-200655</title>
+
+<style type="text/css">
+	table { border-collapse: collapse; display: block; width: 100%; overflow: auto; }
+	td, th { padding: 6px 13px; border: 1px solid #ddd; text-align: right; }
+	tr { background-color: #fff; border-top: 1px solid #ccc; }
+	tr:nth-child(even) { background: #f8f8f8; }
+</style>
+</head>
+<body>
+<pre><code>
+BenchmarkDotNet v0.15.8, Linux Ubuntu 25.04 (Plucky Puffin)
+11th Gen Intel Core i9-11900K 3.50GHz, 1 CPU, 16 logical and 8 physical cores
+.NET SDK 10.0.103
+  [Host]    : .NET 10.0.3 (10.0.3, 10.0.326.7603), X64 RyuJIT x86-64-v4
+  JIT       : .NET 10.0.3 (10.0.3, 10.0.326.7603), X64 RyuJIT x86-64-v4
+  NativeAOT : .NET 10.0.3, X64 NativeAOT x86-64-v4
+</code></pre>
+<pre><code>EnvironmentVariables=Empty  IterationCount=3  LaunchCount=1  
+WarmupCount=3  
+</code></pre>
+
+<table>
+<thead><tr><th>Method            </th><th>Job</th><th>Toolchain  </th><th>Mean</th><th>Error</th><th>StdDev</th><th>Allocated</th>
+</tr>
+</thead><tbody><tr><td>&#39;Full query: 4 tokens&#39;</td><td>JIT</td><td>Default</td><td>527.4 &mu;s</td><td>208.50 &mu;s</td><td>11.43 &mu;s</td><td>-</td>
+</tr><tr><td>&#39;Short query: 1 token&#39;</td><td>JIT</td><td>Default</td><td>583.5 &mu;s</td><td>280.21 &mu;s</td><td>15.36 &mu;s</td><td>-</td>
+</tr><tr><td>&#39;Medium query: 2 tokens&#39;</td><td>JIT</td><td>Default</td><td>528.7 &mu;s</td><td>132.57 &mu;s</td><td>7.27 &mu;s</td><td>-</td>
+</tr><tr><td>&#39;Long query: exact-ish&#39;</td><td>JIT</td><td>Default</td><td>617.5 &mu;s</td><td>28.64 &mu;s</td><td>1.57 &mu;s</td><td>-</td>
+</tr><tr><td>&#39;Subsequence query&#39;</td><td>JIT</td><td>Default</td><td>502.7 &mu;s</td><td>117.12 &mu;s</td><td>6.42 &mu;s</td><td>-</td>
+</tr><tr><td>&#39;No match query&#39;</td><td>JIT</td><td>Default</td><td>477.5 &mu;s</td><td>131.83 &mu;s</td><td>7.23 &mu;s</td><td>-</td>
+</tr><tr><td>&#39;Allocating API&#39;</td><td>JIT</td><td>Default</td><td>591.3 &mu;s</td><td>76.31 &mu;s</td><td>4.18 &mu;s</td><td>88 B</td>
+</tr><tr><td>&#39;Top-1 result&#39;</td><td>JIT</td><td>Default</td><td>588.5 &mu;s</td><td>55.55 &mu;s</td><td>3.05 &mu;s</td><td>-</td>
+</tr><tr><td>&#39;Full query: 4 tokens&#39;</td><td>NativeAOT</td><td>Latest ILCompiler</td><td>524.2 &mu;s</td><td>47.24 &mu;s</td><td>2.59 &mu;s</td><td>1 B</td>
+</tr><tr><td>&#39;Short query: 1 token&#39;</td><td>NativeAOT</td><td>Latest ILCompiler</td><td>606.7 &mu;s</td><td>121.94 &mu;s</td><td>6.68 &mu;s</td><td>1 B</td>
+</tr><tr><td>&#39;Medium query: 2 tokens&#39;</td><td>NativeAOT</td><td>Latest ILCompiler</td><td>554.2 &mu;s</td><td>94.91 &mu;s</td><td>5.20 &mu;s</td><td>1 B</td>
+</tr><tr><td>&#39;Long query: exact-ish&#39;</td><td>NativeAOT</td><td>Latest ILCompiler</td><td>651.1 &mu;s</td><td>141.92 &mu;s</td><td>7.78 &mu;s</td><td>1 B</td>
+</tr><tr><td>&#39;Subsequence query&#39;</td><td>NativeAOT</td><td>Latest ILCompiler</td><td>534.3 &mu;s</td><td>169.95 &mu;s</td><td>9.32 &mu;s</td><td>1 B</td>
+</tr><tr><td>&#39;No match query&#39;</td><td>NativeAOT</td><td>Latest ILCompiler</td><td>501.1 &mu;s</td><td>117.96 &mu;s</td><td>6.47 &mu;s</td><td>1 B</td>
+</tr><tr><td>&#39;Allocating API&#39;</td><td>NativeAOT</td><td>Latest ILCompiler</td><td>637.4 &mu;s</td><td>95.44 &mu;s</td><td>5.23 &mu;s</td><td>89 B</td>
+</tr><tr><td>&#39;Top-1 result&#39;</td><td>NativeAOT</td><td>Latest ILCompiler</td><td>638.1 &mu;s</td><td>252.07 &mu;s</td><td>13.82 &mu;s</td><td>1 B</td>
+</tr></tbody></table>
+</body>
+</html>

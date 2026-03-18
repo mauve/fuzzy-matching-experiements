@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='utf-8' />
+<title>AsciiFuzzyBench.Benchmarks.FuzzyMatcherBenchmarks-20260318-223447</title>
+
+<style type="text/css">
+	table { border-collapse: collapse; display: block; width: 100%; overflow: auto; }
+	td, th { padding: 6px 13px; border: 1px solid #ddd; text-align: right; }
+	tr { background-color: #fff; border-top: 1px solid #ccc; }
+	tr:nth-child(even) { background: #f8f8f8; }
+</style>
+</head>
+<body>
+<pre><code>
+BenchmarkDotNet v0.15.8, Linux Ubuntu 25.04 (Plucky Puffin)
+11th Gen Intel Core i9-11900K 3.50GHz, 1 CPU, 16 logical and 8 physical cores
+.NET SDK 10.0.103
+  [Host]    : .NET 10.0.3 (10.0.3, 10.0.326.7603), X64 RyuJIT x86-64-v4
+  JIT       : .NET 10.0.3 (10.0.3, 10.0.326.7603), X64 RyuJIT x86-64-v4
+  NativeAOT : .NET 10.0.3, X64 NativeAOT x86-64-v4
+</code></pre>
+<pre><code>IterationCount=3  LaunchCount=1  WarmupCount=3  
+</code></pre>
+
+<table>
+<thead><tr><th>Method            </th><th>Job</th><th>Runtime </th><th>Query         </th><th>Mean</th><th>Error</th><th>StdDev</th><th>Allocated</th>
+</tr>
+</thead><tbody><tr><td>OptimizedTop1Score</td><td>JIT</td><td>.NET 10.0</td><td>cosmo(...)reate [30]</td><td>6.664 &mu;s</td><td>7.6707 &mu;s</td><td>0.4205 &mu;s</td><td>-</td>
+</tr><tr><td>OptimizedTop1Score</td><td>NativeAOT</td><td>NativeAOT 10.0</td><td>cosmo(...)reate [30]</td><td>6.788 &mu;s</td><td>2.9442 &mu;s</td><td>0.1614 &mu;s</td><td>-</td>
+</tr><tr><td>OptimizedTop1Score</td><td>JIT</td><td>.NET 10.0</td><td>dns zone a rec add</td><td>7.044 &mu;s</td><td>1.4115 &mu;s</td><td>0.0774 &mu;s</td><td>-</td>
+</tr><tr><td>OptimizedTop1Score</td><td>NativeAOT</td><td>NativeAOT 10.0</td><td>dns zone a rec add</td><td>7.424 &mu;s</td><td>1.7147 &mu;s</td><td>0.0940 &mu;s</td><td>-</td>
+</tr><tr><td>CursorOptimizedTop1Score</td><td>JIT</td><td>.NET 10.0</td><td>dns zone a rec add</td><td>8.154 &mu;s</td><td>3.8668 &mu;s</td><td>0.2120 &mu;s</td><td>-</td>
+</tr><tr><td>CursorOptimizedTop1Score</td><td>JIT</td><td>.NET 10.0</td><td>cosmo(...)reate [30]</td><td>8.186 &mu;s</td><td>6.1986 &mu;s</td><td>0.3398 &mu;s</td><td>-</td>
+</tr><tr><td>OptimizedTop1Score</td><td>JIT</td><td>.NET 10.0</td><td>dataf(...)reate [27]</td><td>8.514 &mu;s</td><td>2.2464 &mu;s</td><td>0.1231 &mu;s</td><td>-</td>
+</tr><tr><td>OptimizedTop1Score</td><td>JIT</td><td>.NET 10.0</td><td>keyvault sec set</td><td>9.475 &mu;s</td><td>7.1691 &mu;s</td><td>0.3930 &mu;s</td><td>-</td>
+</tr><tr><td>OptimizedTop1Score</td><td>NativeAOT</td><td>NativeAOT 10.0</td><td>dataf(...)reate [27]</td><td>9.507 &mu;s</td><td>1.9460 &mu;s</td><td>0.1067 &mu;s</td><td>-</td>
+</tr><tr><td>OptimizedTop1Score</td><td>JIT</td><td>.NET 10.0</td><td>netwo(...)reate [27]</td><td>9.814 &mu;s</td><td>1.5860 &mu;s</td><td>0.0869 &mu;s</td><td>-</td>
+</tr><tr><td>OptimizedTop1Score</td><td>JIT</td><td>.NET 10.0</td><td>webpu grp gr</td><td>9.905 &mu;s</td><td>0.8992 &mu;s</td><td>0.0493 &mu;s</td><td>-</td>
+</tr><tr><td>OptimizedTop1Score</td><td>NativeAOT</td><td>NativeAOT 10.0</td><td>keyvault sec set</td><td>10.556 &mu;s</td><td>2.0475 &mu;s</td><td>0.1122 &mu;s</td><td>-</td>
+</tr><tr><td>CursorOptimizedTop1Score</td><td>JIT</td><td>.NET 10.0</td><td>keyvault sec set</td><td>10.708 &mu;s</td><td>2.3081 &mu;s</td><td>0.1265 &mu;s</td><td>-</td>
+</tr><tr><td>CursorOptimizedTop1Score</td><td>NativeAOT</td><td>NativeAOT 10.0</td><td>cosmo(...)reate [30]</td><td>10.987 &mu;s</td><td>9.5895 &mu;s</td><td>0.5256 &mu;s</td><td>-</td>
+</tr><tr><td>CursorOptimizedTop1Score</td><td>JIT</td><td>.NET 10.0</td><td>dataf(...)reate [27]</td><td>11.029 &mu;s</td><td>2.0162 &mu;s</td><td>0.1105 &mu;s</td><td>-</td>
+</tr><tr><td>CursorOptimizedTop1Score</td><td>NativeAOT</td><td>NativeAOT 10.0</td><td>dns zone a rec add</td><td>11.244 &mu;s</td><td>2.1748 &mu;s</td><td>0.1192 &mu;s</td><td>-</td>
+</tr><tr><td>OptimizedTop1Score</td><td>NativeAOT</td><td>NativeAOT 10.0</td><td>webpu grp gr</td><td>11.245 &mu;s</td><td>2.2926 &mu;s</td><td>0.1257 &mu;s</td><td>-</td>
+</tr><tr><td>OptimizedTop1Score</td><td>JIT</td><td>.NET 10.0</td><td>eventgrid topic list</td><td>11.263 &mu;s</td><td>1.5741 &mu;s</td><td>0.0863 &mu;s</td><td>-</td>
+</tr><tr><td>OptimizedTop1Score</td><td>JIT</td><td>.NET 10.0</td><td>compute vmss update</td><td>11.286 &mu;s</td><td>8.5419 &mu;s</td><td>0.4682 &mu;s</td><td>-</td>
+</tr><tr><td>CursorOptimizedTop1Score</td><td>JIT</td><td>.NET 10.0</td><td>netwo(...)reate [27]</td><td>11.376 &mu;s</td><td>4.0063 &mu;s</td><td>0.2196 &mu;s</td><td>-</td>
+</tr><tr><td>OptimizedTop1Score</td><td>NativeAOT</td><td>NativeAOT 10.0</td><td>netwo(...)reate [27]</td><td>11.739 &mu;s</td><td>1.0804 &mu;s</td><td>0.0592 &mu;s</td><td>-</td>
+</tr><tr><td>CursorOptimizedTop1Score</td><td>JIT</td><td>.NET 10.0</td><td>webpu grp gr</td><td>12.470 &mu;s</td><td>4.3596 &mu;s</td><td>0.2390 &mu;s</td><td>-</td>
+</tr><tr><td>CursorOptimizedTop1Score</td><td>JIT</td><td>.NET 10.0</td><td>eventgrid topic list</td><td>12.797 &mu;s</td><td>1.9571 &mu;s</td><td>0.1073 &mu;s</td><td>-</td>
+</tr><tr><td>CursorOptimizedTop1Score</td><td>JIT</td><td>.NET 10.0</td><td>compute vmss update</td><td>13.120 &mu;s</td><td>3.4299 &mu;s</td><td>0.1880 &mu;s</td><td>-</td>
+</tr><tr><td>OptimizedTop1Score</td><td>NativeAOT</td><td>NativeAOT 10.0</td><td>eventgrid topic list</td><td>13.428 &mu;s</td><td>5.0087 &mu;s</td><td>0.2745 &mu;s</td><td>-</td>
+</tr><tr><td>OptimizedTop1Score</td><td>NativeAOT</td><td>NativeAOT 10.0</td><td>compute vmss update</td><td>13.491 &mu;s</td><td>5.0101 &mu;s</td><td>0.2746 &mu;s</td><td>-</td>
+</tr><tr><td>CursorOptimizedTop1Score</td><td>NativeAOT</td><td>NativeAOT 10.0</td><td>dataf(...)reate [27]</td><td>13.504 &mu;s</td><td>2.3579 &mu;s</td><td>0.1292 &mu;s</td><td>-</td>
+</tr><tr><td>CursorOptimizedTop1Score</td><td>NativeAOT</td><td>NativeAOT 10.0</td><td>keyvault sec set</td><td>14.144 &mu;s</td><td>2.7762 &mu;s</td><td>0.1522 &mu;s</td><td>-</td>
+</tr><tr><td>CursorOptimizedTop1Score</td><td>NativeAOT</td><td>NativeAOT 10.0</td><td>netwo(...)reate [27]</td><td>15.258 &mu;s</td><td>2.1956 &mu;s</td><td>0.1203 &mu;s</td><td>-</td>
+</tr><tr><td>CursorOptimizedTop1Score</td><td>NativeAOT</td><td>NativeAOT 10.0</td><td>eventgrid topic list</td><td>17.473 &mu;s</td><td>2.7198 &mu;s</td><td>0.1491 &mu;s</td><td>-</td>
+</tr><tr><td>CursorOptimizedTop1Score</td><td>NativeAOT</td><td>NativeAOT 10.0</td><td>compute vmss update</td><td>17.728 &mu;s</td><td>8.6886 &mu;s</td><td>0.4763 &mu;s</td><td>-</td>
+</tr><tr><td>CursorOptimizedTop1Score</td><td>NativeAOT</td><td>NativeAOT 10.0</td><td>webpu grp gr</td><td>18.222 &mu;s</td><td>5.3970 &mu;s</td><td>0.2958 &mu;s</td><td>-</td>
+</tr><tr><td>OptimizedTop1Score</td><td>JIT</td><td>.NET 10.0</td><td>stor acc show</td><td>22.526 &mu;s</td><td>6.4567 &mu;s</td><td>0.3539 &mu;s</td><td>-</td>
+</tr><tr><td>CursorOptimizedTop1Score</td><td>JIT</td><td>.NET 10.0</td><td>stor acc show</td><td>26.228 &mu;s</td><td>5.3200 &mu;s</td><td>0.2916 &mu;s</td><td>-</td>
+</tr><tr><td>OptimizedTop1Score</td><td>NativeAOT</td><td>NativeAOT 10.0</td><td>stor acc show</td><td>34.369 &mu;s</td><td>8.4688 &mu;s</td><td>0.4642 &mu;s</td><td>-</td>
+</tr><tr><td>CursorOptimizedTop1Score</td><td>NativeAOT</td><td>NativeAOT 10.0</td><td>stor acc show</td><td>36.960 &mu;s</td><td>8.0259 &mu;s</td><td>0.4399 &mu;s</td><td>-</td>
+</tr></tbody></table>
+</body>
+</html>

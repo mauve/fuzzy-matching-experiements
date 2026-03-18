@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='utf-8' />
+<title>LayoutComparison-20260318-223205</title>
+
+<style type="text/css">
+	table { border-collapse: collapse; display: block; width: 100%; overflow: auto; }
+	td, th { padding: 6px 13px; border: 1px solid #ddd; text-align: right; }
+	tr { background-color: #fff; border-top: 1px solid #ccc; }
+	tr:nth-child(even) { background: #f8f8f8; }
+</style>
+</head>
+<body>
+<pre><code>
+BenchmarkDotNet v0.15.8, Linux Ubuntu 25.04 (Plucky Puffin)
+11th Gen Intel Core i9-11900K 3.50GHz, 1 CPU, 16 logical and 8 physical cores
+.NET SDK 10.0.103
+  [Host]  : .NET 10.0.3 (10.0.3, 10.0.326.7603), X64 RyuJIT x86-64-v4
+  Default : .NET 10.0.3 (10.0.3, 10.0.326.7603), X64 RyuJIT x86-64-v4
+</code></pre>
+<pre><code>Job=Default  EnvironmentVariables=Empty  
+</code></pre>
+
+<table>
+<thead><tr><th>Method</th><th>Categories</th><th>Mean</th><th>Error</th><th>StdDev</th><th>Ratio</th><th>Allocated</th><th>Alloc Ratio</th>
+</tr>
+</thead><tbody><tr><td>&#39;string[]&#39;</td><td>Full query</td><td>508.8 &mu;s</td><td>8.70 &mu;s</td><td>10.69 &mu;s</td><td>1.00</td><td>-</td><td>NA</td>
+</tr><tr><td>contiguous</td><td>Full query</td><td>559.9 &mu;s</td><td>8.10 &mu;s</td><td>7.58 &mu;s</td><td>1.10</td><td>-</td><td>NA</td>
+</tr><tr><td>&#39;string[]&#39;</td><td>Medium query</td><td>523.4 &mu;s</td><td>9.22 &mu;s</td><td>8.18 &mu;s</td><td>1.00</td><td>-</td><td>NA</td>
+</tr><tr><td>contiguous</td><td>Medium query</td><td>630.1 &mu;s</td><td>11.68 &mu;s</td><td>25.64 &mu;s</td><td>1.20</td><td>-</td><td>NA</td>
+</tr><tr><td>&#39;string[]&#39;</td><td>No match</td><td>531.6 &mu;s</td><td>11.72 &mu;s</td><td>34.39 &mu;s</td><td>1.00</td><td>-</td><td>NA</td>
+</tr><tr><td>contiguous</td><td>No match</td><td>526.7 &mu;s</td><td>10.24 &mu;s</td><td>13.31 &mu;s</td><td>0.99</td><td>-</td><td>NA</td>
+</tr><tr><td>&#39;string[]&#39;</td><td>Short query</td><td>587.8 &mu;s</td><td>11.22 &mu;s</td><td>12.47 &mu;s</td><td>1.00</td><td>-</td><td>NA</td>
+</tr><tr><td>contiguous</td><td>Short query</td><td>670.1 &mu;s</td><td>10.90 &mu;s</td><td>9.67 &mu;s</td><td>1.14</td><td>-</td><td>NA</td>
+</tr></tbody></table>
+</body>
+</html>
